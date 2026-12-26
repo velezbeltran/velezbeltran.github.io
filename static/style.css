@@ -137,7 +137,13 @@ footer svg { width: 15px }
 /* Compact publication rows on the homepage. */
 .publications .paper { padding-block: 21px }
 @media(min-width: 621px) {
-  .publications .paper { grid-template-columns: 18% minmax(0, 1fr); gap: 26px }
+  .publications .paper, .weekly-puzzle {
+    display: grid;
+    grid-template-columns: 18% minmax(0, 1fr);
+    gap: 26px;
+    align-items: center;
+  }
+  .puzzle-copy { padding-right: 22px }
 }
 
 /* Research archive */
@@ -158,19 +164,29 @@ footer svg { width: 15px }
 
 /* Weekly note below the publication list */
 .weekly-puzzle {
+  width: 100%;
   margin-top: 36px;
-  padding: 18px 22px;
-  display: flex;
-  gap: 14px;
-  border: 1px solid var(--line);
+  padding-block: 20px;
+  box-shadow: inset 0 0 0 1px var(--line);
   border-radius: 12px;
   background: var(--panel);
 }
-.weekly-puzzle > svg { flex: none; color: var(--rust) }
-.weekly-puzzle > div { min-width: 0 }
-.puzzle-note { margin: 0; text-wrap: balance; font-size: 14px; line-height: 1.5; color: var(--muted) }
+.puzzle-label {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  color: var(--rust);
+  font-size: 11px;
+  font-weight: 650;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+}
+.puzzle-note { margin: 0; text-wrap: pretty; font-size: 14px; line-height: 1.5; color: var(--muted) }
 .puzzle-question { margin: 8px 0 0; text-wrap: pretty; font: 17px/1.45 var(--serif); color: var(--ink) }
 @media (max-width: 620px) {
-  .weekly-puzzle { margin-top: 28px; padding: 16px; gap: 10px }
+  .weekly-puzzle { margin-top: 28px; padding: 16px }
+  .puzzle-label { flex-direction: row; gap: 8px; margin-bottom: 10px }
+  .puzzle-label svg { width: 20px; height: 20px }
   .puzzle-question { font-size: 16px }
 }

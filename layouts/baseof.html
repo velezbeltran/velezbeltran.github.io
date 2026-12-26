@@ -19,7 +19,8 @@
   <script>
     try { document.documentElement.dataset.theme = localStorage.getItem("theme") || "" } catch {}
   </script>
-  <link rel="stylesheet" href="/style.css">
+  {{ $css := resources.FromString "style.css" (readFile "static/style.css") | fingerprint }}
+  <link rel="stylesheet" href="{{ $css.RelPermalink }}">
 </head>
 <body>
   <a href="#main" class="skip">Skip to content</a>
