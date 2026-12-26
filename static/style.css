@@ -132,8 +132,7 @@ footer svg { width: 15px }
 .demo { display:block; width:100%; border:0; padding:24px; background:var(--panel); border-radius:12px; color-scheme: inherit }
 .equal { display: block; margin-top: 10px; font: 13px/1.5 system-ui, sans-serif; color: var(--muted) }
 
-/* Use the archive rows without the extra description on the homepage. */
-.publications .question { display: none }
+/* Compact publication rows on the homepage. */
 .publications .paper { padding-block: 21px }
 @media(min-width: 621px) {
   .publications .paper { grid-template-columns: 18% minmax(0, 1fr); gap: 26px }
@@ -148,11 +147,9 @@ footer svg { width: 15px }
 .results { display: flex; justify-content: space-between; align-items: baseline; color: var(--muted); font-size: 15px }
 .year { margin-top: 34px }
 .year h2 { padding-bottom: 12px; border-bottom: 1px solid var(--line) }
-.question { margin: 8px 0; line-height: 1.45; font-size: 16px }
 [hidden] { display: none !important }
 @media(max-width: 620px) {
   .filters { display: grid; grid-template-columns: 1fr auto }
   .filters input { grid-column: 1/-1 }
   .filters select { min-width: 0 }
-  .question { font-size: 15px }
 }

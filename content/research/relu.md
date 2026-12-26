@@ -1,17 +1,14 @@
 ---
 title: "ReLU to the Rescue: Improve Your On-Policy Actor-Critic with Positive Advantages"
-date: 2023-06-02
-venue: "arXiv 2023"
+date: 2024-07-21
+venue: "ICML 2024"
 topics: ["Reinforcement learning"]
 authors: "A. Jesson, C. Lu, G. Gupta, **N. Beltran-Velez**, et al."
 fullauthors: "Andrew Jesson, Chris Lu, Gunshi Gupta, **Nicolas Beltran-Velez**, Angelos Filos, Jakob Nicolaus Foerster, Yarin Gal"
 figure: relu
-paper: https://arxiv.org/abs/2306.01460
+paper: https://proceedings.mlr.press/v235/jesson24a.html
 code: https://github.com/anndvision/vsop
-description: "What happens if an agent learns only from positive advantages?"
 ---
-
-## What happens if an agent learns only from positive advantages?
 
 In an actor-critic algorithm, the advantage estimates how much better an action was than the policy’s expected performance in that state. Applying a ReLU sets negative estimates to zero.
 

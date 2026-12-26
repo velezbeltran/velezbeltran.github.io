@@ -1,17 +1,16 @@
 ---
 title: "RoboJEPA: Scaling Robotic Latent World Models"
-date: 2026-10-07
-venue: "arXiv 2026"
+date: 2027-04-26
+publishDate: 2026-10-07
+lastmod: 2026-12-26
+venue: "ICLR 2027"
 topics: ["World models"]
 authors: "A. Zholus, **N. Beltran-Velez**, J. Yuan, S. Chandar, et al."
 fullauthors: "Artem Zholus, **Nicolas Beltran-Velez**, Jianhao Yuan, Sarath Chandar, Tushar Nagarajan, Daniel Severo, Koustuv Sinha, Michal Drozdzal, Adriana Romero Soriano, Jeannette Bohg, Nicolas Ballas, Mahmoud Assran"
 figure: robojepa
 paper: https://arxiv.org/abs/2610.10515
 code: https://github.com/facebookresearch/robo_jepa
-description: "Can we predict how well a robot will plan before testing it on hardware?"
 ---
-
-## Can we predict how well a robot will plan before testing it on hardware?
 
 A robot can evaluate candidate actions by imagining what would happen next. RoboJEPA predicts the outcome of an action sequence in a learned representation of the scene.
 

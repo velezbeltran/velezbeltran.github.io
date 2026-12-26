@@ -8,10 +8,7 @@ fullauthors: "Jianhao Yuan, Xiaofeng Zhang⁎, Felix Friedrich⁎, **Nicolas Bel
 figure: physics
 paper: https://arxiv.org/abs/2601.10553
 code: https://github.com/facebookresearch/WMReward
-description: "Can a world model help a video generator obey the laws of physics?"
 ---
-
-## Can a world model help a video generator obey the laws of physics?
 
 A generated video can look convincing frame by frame while showing a ball moving along an impossible trajectory. We investigate how much of that error comes from the way the video is sampled.
 

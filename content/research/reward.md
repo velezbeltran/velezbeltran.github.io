@@ -7,10 +7,7 @@ authors: "**N. Beltran-Velez**, F. Friedrich, Z. Xiaofeng, R. Askari-Hemmat, et 
 fullauthors: "**Nicolas Beltran-Velez**, Felix Friedrich, Zhang Xiaofeng, Reyhane Askari-Hemmat, Xiaochuang Han, Adriana Romero-Soriano, Michal Drozdzal"
 figure: reward
 paper: https://arxiv.org/abs/2606.19162
-description: "Can the training data itself tell an image generator what to improve?"
 ---
-
-## Can the training data itself tell an image generator what to improve?
 
 Even after training on real images, a generator can produce distorted shapes or unrealistic textures. Can we correct those mistakes without asking people to rank additional samples?
 

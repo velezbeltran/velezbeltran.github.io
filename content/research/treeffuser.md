@@ -8,10 +8,7 @@ fullauthors: "**Nicolas Beltran-Velez**⁎, Alessandro Antonio Grande⁎, Achill
 figure: treeffuser
 paper: https://proceedings.neurips.cc/paper_files/paper/2024/hash/d64a008c2fa8392afaa7d7036a017042-Abstract-Conference.html
 code: https://github.com/blei-lab/treeffuser
-description: How can we predict a full distribution from tabular data?
 ---
-
-## How can we predict a full distribution from tabular data?
 
 A point prediction can hide several plausible outcomes. For example, two customers with the same expected spending might have very different chances of making a large purchase.
 

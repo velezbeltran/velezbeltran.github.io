@@ -8,10 +8,7 @@ fullauthors: "Claudia Shi⁎, **Nicolas Beltran-Velez**⁎, Achille Nazaret⁎, 
 figure: circuits
 paper: https://proceedings.neurips.cc/paper_files/paper/2024/hash/abccb8a90b30d45b948360ba41f5a20f-Abstract.html
 code: https://github.com/blei-lab/circuitry
-description: How much of a language model’s behavior can a small subnetwork explain?
 ---
-
-## How much of a language model’s behavior can a small subnetwork explain?
 
 Researchers often identify a set of attention heads and other components that appear to implement a particular behavior. How can we test that claim?
 

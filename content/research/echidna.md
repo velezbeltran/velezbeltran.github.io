@@ -8,10 +8,7 @@ fullauthors: "Joy Linyue Fan, Mingxuan Zhang, William O’Brien, Joshua D. Myers
 figure: echidna
 paper: https://doi.org/10.1038/s41592-026-03279-4
 code: https://github.com/azizilab/echidna
-description: "How do changes in DNA copy number relate to differences in cell behavior?"
 ---
-
-## How do changes in DNA copy number relate to differences in cell behavior?
 
 Cells in a tumor can carry different numbers of copies of the same genomic region. This variation is one of several factors that can shape the gene expression patterns we observe.
 

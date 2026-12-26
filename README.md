@@ -9,12 +9,12 @@ Run `hugo server -D` and open [localhost:1313](http://localhost:1313/). The prev
 ## Make a change
 
 - Edit the bio in `content/_index.md` and social links in `hugo.toml`.
-- The homepage shows the five newest papers automatically. Set `date` in each research file as `YYYY-MM-DD`. Use the conference start date, journal publication date or first arXiv posting for a preprint. If only a month is known, use its first day for sorting.
+- The homepage shows the five newest papers automatically. Set `date` in each research file as `YYYY-MM-DD`. Use the conference start date, journal publication date or first arXiv posting for a preprint. If only a month is known, use its first day for sorting. For a paper accepted at a future conference, set `date` to the conference start and `publishDate` to the first public posting. Set `lastmod` to the day you updated the page. This keeps the paper visible now. The first build on or after the conference start removes the “Accepted” label.
 - The blog is hidden. Set `ignoreFiles = []` in `hugo.toml` to restore the Blog tab, posts and RSS feed. The three newest posts will appear above Recent publications. Restart the preview server after changing this setting.
 - Create an article with `hugo new content posts/my-article.md`. Add a short description and set `draft: false` when ready. The blog list, home page and RSS feed update automatically. The two original notes use custom URLs to preserve old links.
 - Write math as `$x^2$` or as a display between lines containing `$$`. Hugo renders LaTeX to MathML at build time with KaTeX.
 - Put a standalone demo in `static/demos/name/index.html` and embed it with `{{< demo "name" "Accessible title" "360" >}}`. The last argument is the frame height in pixels. See the clocks example.
-- Copy a file in `content/research/` for a new paper. Research lists all papers by date, grouped by year. The Research page also shows the description. Add `topics` as a list for filtering. The search includes full author names, titles, venues and descriptions. A figure named `example` uses `static/images/example.svg`. Omit the figure or code field if unavailable.
+- Copy a file in `content/research/` for a new paper. Research lists all papers by date, grouped by year. Add `topics` as a list for filtering. The search includes full author names, titles, venues and topics. A figure named `example` uses `static/images/example.svg`. Omit the figure or code field if unavailable.
 
 ## Publish
 

@@ -1,10 +1,9 @@
 <article class="paper" data-authors="{{ .Params.fullauthors | markdownify | plainify }}" data-topics="{{ delimit (.Params.topics | default slice) "|" }}">
   {{ with .Params.figure }}<img src="/images/{{ . }}.svg" width="180" height="118" alt="">{{ end }}
   <div>
-    <div class="venue">{{ .Params.venue }}</div>
+    <div class="venue">{{ partial "venue.html" . }}</div>
     <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
     <div class="authors">{{ .Params.authors | markdownify }}</div>
-    <p class="question">{{ .Description }}</p>
     {{ partial "links.html" . }}
   </div>
 </article>
