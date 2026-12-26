@@ -155,3 +155,23 @@ footer svg { width: 15px }
   .filters input { grid-column: 1/-1 }
   .filters select { min-width: 0 }
 }
+
+/* Weekly note below the publication list */
+.weekly-puzzle {
+  max-width: 640px;
+  margin: 36px auto 0;
+  padding: 18px 22px;
+  display: flex;
+  gap: 14px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--panel);
+}
+.weekly-puzzle > svg { flex: none; color: var(--rust) }
+.puzzle-note { display: flow-root; margin: 0; text-wrap: balance; font-size: 14px; line-height: 1.5; color: var(--muted) }
+.puzzle-question { margin: 8px 0 0; text-wrap: pretty; font: 17px/1.45 var(--serif); color: var(--ink) }
+@media (max-width: 620px) {
+  .weekly-puzzle { margin-top: 28px; padding: 16px; display: block }
+  .weekly-puzzle > svg { float: left; margin-right: 8px }
+  .puzzle-question { font-size: 16px }
+}

@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Probability puzzles · Weekly schedule</title>
+<style>
+:root{color-scheme:light;--paper:#fdfbf7;--ink:#28251f;--muted:#68615a;--rust:#993b20;--line:#ded7cc;--card:#f6f1e9}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--paper:#211f1c;--ink:#faf5ed;--muted:#c1b8ad;--rust:#ffab86;--line:#494239;--card:#302c28}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.5 system-ui,sans-serif}
+main{max-width:820px;margin:auto;padding:clamp(24px,6vw,64px) clamp(18px,5vw,42px)}
+h1,h2,p{margin:0}
+h1,h2,.name,.question{font-family:Georgia,serif;font-weight:normal}
+h1{font-size:clamp(33px,6vw,50px);line-height:1.12;letter-spacing:-.04em;margin:8px 0 22px}
+h2{font-size:26px;line-height:1.2;margin:7px 0}
+.eyebrow{text-transform:uppercase;letter-spacing:.11em;font-size:12px;font-weight:650;color:var(--rust)}
+header,.tabs,.progress{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+small,time,.status,#empty{font-size:14px;color:var(--muted)}
+button,select{font:inherit;color:inherit;background:var(--paper);cursor:pointer}
+select{border:1px solid var(--line);padding:5px 9px;border-radius:6px}
+progress{appearance:none;width:100%;border:0;display:block;height:6px;border-radius:4px;overflow:hidden;background:var(--line);margin:10px 0 22px}
+progress::-webkit-progress-bar{background:var(--line)}
+progress::-webkit-progress-value{background:var(--rust)}
+progress::-moz-progress-bar{background:var(--rust)}
+article{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:clamp(16px,4vw,26px)}
+.question{font-size:18px;line-height:1.5;text-wrap:pretty}
+.tabs{justify-content:flex-start;border-bottom:1px solid var(--line);gap:24px;margin-top:18px}
+button{border:0;border-bottom:2px solid transparent;padding:10px 0;color:var(--muted)}
+button[aria-pressed=true],button:hover,summary:hover .name,details.current .status{color:var(--rust)}
+button[aria-pressed=true]{border-color:currentColor}
+details{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;display:grid;grid-template-columns:112px 1fr auto 16px;align-items:center;gap:10px;padding:15px 0;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";font-size:19px;color:var(--muted);text-align:center}
+details[open] summary:after{content:"−"}
+.name{font-size:19px;line-height:1.3}
+details .question{margin:0 0 20px 122px}
+#empty,footer{margin-top:20px}
+@media(max-width:580px){summary{grid-template-columns:1fr auto 18px;gap:4px 8px}.name{grid-column:1/3;grid-row:2}.status{grid-column:2}summary:after{grid-row:1/3;grid-column:3}details .question{margin-left:0}.tabs{gap:18px}time,.status,small{font-size:13px}}
+</style>
+</head>
+<body>
+<main>
+  <header><span class="eyebrow">Weekly schedule</span><select id="round" aria-label="Rotation"></select></header>
+  <h1>Probability puzzles</h1>
+  <div class="progress" aria-live="polite"><strong id="used"></strong><small id="remaining"></small></div>
+  <progress id="progress" aria-label="Puzzles used in selected rotation"></progress>
+  <article>
+    <div class="eyebrow" id="label"></div>
+    <h2 id="title"></h2>
+    <p class="question" id="today"></p>
+  </article>
+  <nav class="tabs" aria-label="Filter the schedule">
+    <button data-filter="all" aria-pressed="true">All puzzles</button>
+    <button data-filter="used" aria-pressed="false">Used</button>
+    <button data-filter="next" aria-pressed="false">Upcoming</button>
+  </nav>
+  <div id="list"></div>
+  <p id="empty" hidden>No puzzles in this view.</p>
+  <footer><small>Dates show when each puzzle starts. New puzzles appear Mondays at 00:00 UTC. Used includes this week and counts scheduled puzzles, regardless of visits.</small></footer>
+  <noscript>Open this file in a browser with JavaScript enabled to see the schedule.</noscript>
+</main>
+<script>
+{{ .script | safeJS }}
+const titles = {{ apply .bank "index" "." "title" }};
+const questions = {{ .questions }};
+const byId = id => document.getElementById(id);
+const date = ms => new Date(ms).toLocaleDateString('en-US', {timeZone:'UTC', month:'short', day:'numeric', year:'numeric'});
+const count = titles.length;
+const select = byId('round');
+let current, filter = 'all';
+
+function render() {
+  const round = Number(select.value);
+  const {order, start} = puzzleSchedule(count, firstMonday + round * count * weekMs);
+  const used = round < current.round ? count : current.index + 1;
+  byId('used').textContent = used + ' of ' + count + ' used';
+  byId('remaining').textContent = (count - used) + ' remaining';
+  byId('progress').max = count;
+  byId('progress').value = used;
+  const list = byId('list');
+  list.replaceChildren();
+  order.forEach((id, i) => {
+    if ((filter === 'used' && i >= used) || (filter === 'next' && i < used)) return;
+    const row = document.createElement('details');
+    const active = current.round === round && current.index === i;
+    if (active) row.className = 'current';
+    row.innerHTML = '<summary><time></time><span class="name"></span><span class="status"></span></summary><p class="question"></p>';
+    row.querySelector('time').textContent = date(Math.max(launch, start + i * weekMs));
+    row.querySelector('.name').textContent = titles[id];
+    row.querySelector('.status').textContent = active ? 'This week' : i < used ? 'Used' : 'Upcoming';
+    row.querySelector('p').innerHTML = questions[id];
+    list.append(row);
+  });
+  byId('empty').hidden = !!list.childElementCount;
+}
+select.onchange = render;
+const filters = document.querySelectorAll('button[data-filter]');
+for (const button of filters) button.onclick = () => {
+  filter = button.dataset.filter;
+  for (const tab of filters) tab.setAttribute('aria-pressed', tab === button);
+  render();
+};
+watchPuzzleWeek(count, schedule => {
+  if (current && current.next === schedule.next) return;
+  current = schedule;
+  select.replaceChildren();
+  for (let r = current.round; r >= 0; --r) select.add(new Option('Rotation ' + (r + 1), r));
+  const id = current.order[current.index];
+  byId('label').textContent = 'This week · ' + date(Math.max(launch, current.next - weekMs));
+  byId('title').textContent = titles[id];
+  byId('today').innerHTML = questions[id];
+  render();
+});
+</script>
+</body>
+</html>

@@ -17,6 +17,14 @@ Run `hugo server -D` and open [localhost:1313](http://localhost:1313/). The prev
 - Put a standalone demo in `static/demos/name/index.html` and embed it with `{{< demo "name" "Accessible title" "360" >}}`. The last argument is the frame height in pixels. See the clocks example.
 - Copy a file in `content/research/` for a new paper. Research lists all papers by date, grouped by year. Add `topics` as a list for filtering. The search includes full author names, titles, venues and topics. A figure named `example` uses `static/images/example.svg`. Omit the figure or code field if unavailable.
 
+## Weekly probability puzzle
+
+The homepage shows one puzzle at a time. The first rotation in `data/puzzles.yaml` is a saved random permutation, starting December 26, 2026. A new question appears every Monday at 00:00 UTC. After the last one, `assets/puzzles.js` shuffles the whole set again using the rotation number. Returning visitors, new devices and open tabs share the same schedule. No database or weekly deploy is needed.
+
+Run `hugo --environment tracker --destination .preview/tracker` and open `.preview/tracker/puzzle-tracker.html` in a browser. This standalone file updates its counts and dates using the same clock as the site. Used includes the current week. It tracks scheduled appearances, not views. The normal Pages build omits this file. The questions themselves are public.
+
+Keep the order stable. Edit wording in place and use Markdown or inline math in the question field. To extend the first rotation, append new entries in shuffled order before it ends and regenerate the tracker. Changing the total after the first rotation changes the boundaries of later rotations.
+
 ## Artwork
 
 The homepage uses a static SVG. Link previews use the matching PNG. Both are checked in so Hugo builds without Node or ImageMagick.

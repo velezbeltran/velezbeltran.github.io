@@ -1,0 +1,685 @@
+# First rotation, shuffled once. Keep the order stable to preserve the calendar.
+
+- title: "The skeptical reviewer"
+  question: >-
+    Three referees judge whether a proof is correct. Whether the proof is valid
+    or flawed, each referee gets it right with probability $3/4$, and any two
+    judgments are independent given the truth. How high can the probability of a
+    wrong majority verdict be?
+
+- title: "The price of a second look"
+  question: >-
+    I offer two independent uniform draws from $[0,1]$. After seeing the first,
+    you must take it or commit to the second. For a fixed fee you can instead
+    see both and take the larger. If you maximize your expected net payoff,
+    which fee maximizes my expected revenue?
+
+- title: "The painted fence"
+  question: >-
+    Every morning, a painter picks a point uniformly at random on a fence and
+    flips a fair coin to choose an end. She paints everything between them a
+    brand-new color. All choices are independent. In the long run, what’s the
+    probability that exactly two colors are visible?
+
+- title: "The hidden message"
+  question: >-
+    You choose a string of $k$ H’s and T’s. I write down $2^k$ fair coin flips
+    and insert your string into a uniformly chosen gap (the ends count). You see
+    the result and guess the gap. As $k$ grows, what does your best possible
+    success probability approach?
+
+- title: "Packing the shelves"
+  question: >-
+    A shelf holds $n$ numbered books in uniformly random order. One move takes a
+    book out and reinserts it anywhere. If you sort the shelf using as few moves
+    as possible, how does the expected number of books you never move grow with
+    $n$?
+
+- title: "The final postcard"
+  question: >-
+    Every day I mail a postcard to one of $n$ friends chosen independently and
+    uniformly. I stop once each friend has at least two postcards. As $n$ grows,
+    what’s the leading term of the expected time between the last first postcard
+    and the last second postcard? Ignore delivery time.
+
+- title: "One extra ferry"
+  question: >-
+    A ferry schedule repeats every hour. Its $n$ departure times within the hour
+    are independent and uniform. After seeing the schedule, you can add one
+    departure per hour at a time of your choice. By how many minutes can you
+    reduce the longest gap, on average, to leading order in $n$?
+
+- title: "The noisy metronome"
+  question: >-
+    A metronome clicks at every integer second. Each click is independently
+    delayed by a uniform time in $[0,2]$ seconds. As $n$ grows, what fraction of
+    the first $n$ clicks do you expect to have an arrival rank different from
+    their original rank?
+
+- title: "The mosaic"
+  question: >-
+    Each tile of an $n \times n$ mosaic is independently red or blue with equal
+    probability. We can flip the colors of entire rows and columns as often as
+    we like. How does the expected maximum number of red tiles above $n^2/2$
+    grow with $n$?
+
+- title: "A lucky streak"
+  question: >-
+    I toss a fair coin $n$ times. Find a function $f(n)$ so that the longest
+    stretch with at most one tail differs from $f(n)$ by at most a fixed
+    constant with probability at least 99% for all large $n$. How does it
+    compare with the longest all-heads stretch?
+
+- title: "The train of dominoes"
+  question: >-
+    A straight row has $n$ dominoes. Each gets an independent uniform push time
+    in $[0,1]$. A domino still upright at its time knocks down itself and its
+    immediate right neighbor, if any. Fallen dominoes do nothing. As $n$ grows,
+    what fraction of pushes actually do something, in expectation?
+
+- title: "The clipped forecast"
+  question: >-
+    A perfectly calibrated forecaster reports a rain probability uniformly
+    distributed on $[0,1]$. Its display can show only three numbers. You choose
+    them and how forecasts map to them. What’s the smallest possible mean
+    squared error against the actual zero-or-one rain outcome?
+
+- title: "The dinner reservation"
+  question: >-
+    You have two tables for $n$ groups arriving in uniformly random order with
+    distinct tips. Each table seats one group. You learn only each tip’s rank
+    among those seen so far and must seat or turn away each group immediately.
+    What’s your best chance of seating both top tippers?
+
+- title: "The saved run"
+  question: >-
+    You run $n$ experiments with independent scores from the same continuous
+    distribution. You save the first run and every run that sets a new high.
+    Afterward, you choose one saved run uniformly at random. How do the mean and
+    median of the chosen run’s index grow with $n$?
+
+- title: "The missing digit"
+  question: >-
+    I roll a fair six-sided die until every face has appeared. What is the
+    probability that the face on the very first roll appears exactly twice in
+    the entire sequence?
+
+- title: "The editor’s veto"
+  question: >-
+    Two independent uniform scores on $[0,1]$ arrive one at a time. After seeing
+    the first, you may discard it and take the second. Your score is the value
+    you keep. Among strategies that discard the first draw with probability
+    $1/2$, how small can you make the variance of your score?
+
+- title: "A string of victories"
+  question: >-
+    I flip a fair coin until I get $k$ consecutive heads or $k$ consecutive
+    tails. Given that heads won, how likely is it that the first flip was heads?
+    As $k$ grows, how much better than chance can you predict the winner from
+    the first flip?
+
+- title: "The busiest station"
+  question: >-
+    Each of $n$ listeners independently tunes to one of $n$ stations uniformly.
+    How many listeners does the most popular station have to leading order in
+    probability?
+
+- title: "Crossing paths"
+  question: >-
+    Two cyclists cross an $n \times n$ grid of blocks from southwest to
+    northeast, corner to corner. They pick shortest routes independently and
+    uniformly at random. For $n \ge 2$, is it more likely they share one
+    intersection besides the endpoints, or none? By what factor?
+
+- title: "The empty seminar"
+  question: >-
+    Each of $n$ students independently picks two distinct seminars uniformly
+    from $n$ choices. How many seminars go unchosen? Find the leading terms of
+    both the mean and variance.
+
+- title: "The wrong luggage"
+  question: >-
+    At baggage claim, $n$ travelers pick up the $n$ bags in uniformly random
+    order, one each. Everyone with the correct bag leaves. The others pool their
+    bags and try again with a fresh random assignment. How many rounds does it
+    take on average? What is the order of the standard deviation?
+
+- title: "The tangled harp"
+  question: >-
+    A harp maker strings $n$ chords across a circular frame. All $2n$ endpoints
+    are independent and uniform on the rim. As $n$ grows, how fast does the
+    standard deviation of the number of crossing pairs grow?
+
+- title: "The shuffled paragraph"
+  question: >-
+    A paragraph consists of $n$ copies of each of three words in uniformly
+    random order. How many times, on average, have all three words appeared
+    equally often as you read from left to right? Count the end but not the
+    beginning. Find the leading term.
+
+- title: "Two forecasts"
+  question: >-
+    Two weather apps give independent forecasts, each uniform on $[0,1]$. Each
+    app is perfectly calibrated. When it forecasts $p$, it rains with
+    probability $p$. If you see both forecasts, what’s the highest accuracy you
+    can guarantee in predicting rain or no rain?
+
+- title: "The shortlist"
+  question: >-
+    Each of $n$ apartments gets three scores, for sunlight, quiet and space. All
+    scores are independent and uniform on $[0,1]$. You rule out an apartment if
+    another beats it on all three scores. As $n$ grows, what’s the leading term
+    of the expected number left?
+
+- title: "The first pause"
+  question: >-
+    I flip a fair coin $2n$ times, conditioned on getting $n$ heads. I pause
+    whenever the running counts of heads and tails are equal. How does the
+    expected number of flips from the start to the first pause grow with $n$?
+    Give the leading constant.
+
+- title: "The letter generator"
+  question: >-
+    A generator prints eleven letters, each equally likely to be A or B. Any
+    three positions are independent. What’s the largest possible probability
+    that the letters alternate perfectly from start to finish, beginning with
+    either letter?
+
+- title: "Two halves of a city"
+  question: >-
+    Each bank of a river has $n$ houses, with $n$ even. A random matching pairs
+    all $2n$ houses uniformly. What’s the leading term of the probability that
+    exactly half the pairs need a bridge?
+
+- title: "One more question"
+  question: >-
+    A student’s chance of a correct answer is drawn uniformly from $[0,1]$.
+    Answers are independent given that chance. After each of six questions you
+    may end the quiz and take the fraction correct so far as your score. How
+    high can you make your expected score?
+
+- title: "An odd coincidence"
+  question: >-
+    I draw $p$ uniformly from $[0,1]$ and flip a coin with that heads
+    probability independently $n$ times. I tell you only that the number of
+    heads was even. What’s your best chance of guessing the next flip, as a
+    function of $n$?
+
+- title: "The disappearing taxi"
+  question: >-
+    Taxis arrive as a Poisson process at one per minute for ten minutes. Each
+    time one arrives, you must hail it or let it go. You may hail only one. To
+    win it must be the second-to-last taxi. When should you act, and how often
+    will you win?
+
+- title: "The election night call"
+  question: >-
+    There are $n$ votes for Ada and $n-1$ for Ben, counted in uniformly random
+    order. The announcer declares a leader after each vote unless tied. How many
+    times, on average, does the announced name change? Find the leading term,
+    ignoring ties between announcements.
+
+- title: "The early exit"
+  question: >-
+    A game offers $n$ independent uniform draws on $[0,1]$, one at a time.
+    Accept one immediately or lose it forever. If you maximize the expected
+    value you take home, what’s the leading term of the gap between your
+    expected payoff and the expected maximum of all $n$ draws?
+
+- title: "Above or below?"
+  question: >-
+    We each draw a number independently and uniformly from $[0,1]$. I tell you
+    whether mine exceeds a threshold we chose in advance. You see yours and may
+    replace it with a fresh uniform draw. Which threshold gives you the best
+    chance of beating me?
+
+- title: "The empty locker"
+  question: >-
+    A prize is equally likely to be in any of $n$ lockers. Each check costs one
+    minute. A check of the correct locker finds the prize with probability
+    $1/2$, independently each time. You may revisit lockers. How little time can
+    you expect to spend before finding it?
+
+- title: "Around the clock"
+  question: >-
+    A robot starts at 1 on a clock face numbered 1 through $n$. Each step, a
+    fresh fair coin flip sends it one number clockwise or counterclockwise. It
+    stops once it’s visited every number. On average, how many numbers did it
+    visit exactly once? Count the start as a visit.
+
+- title: "The shrinking island"
+  question: >-
+    A point is chosen uniformly on a unit interval and stays hidden. Each round
+    you cut the remaining interval at an independent uniform location and keep
+    the piece containing the point. How many cuts do you expect to need before
+    the remaining length is less than $1/n$?
+
+- title: "The coffee tasting"
+  question: >-
+    Two jars have independent uniform fractions of dark beans on $[0,1]$. You
+    sample once from each jar, then once more from either jar, always with
+    replacement. What’s your best chance of identifying the jar with the higher
+    fraction of dark beans?
+
+- title: "The impatient knight"
+  question: >-
+    A knight starts on a corner of an ordinary chessboard and repeatedly chooses
+    a legal move uniformly at random. How many moves does it expect to make
+    before landing on any corner again, possibly the starting corner?
+
+- title: "The quiet bidder"
+  question: >-
+    Three independent bids are uniform on $[0,1]$. You see your own bid and
+    learn that you didn’t bid the highest. You may pay to see the lower of the
+    other two bids. Averaged over losing bids, how much does this information
+    reduce the minimum mean squared error in estimating the winning bid?
+
+- title: "The wandering majority"
+  question: >-
+    A village starts with $r$ red hats and $b$ blue hats. Each minute a
+    uniformly chosen villager copies the color of a uniformly chosen other
+    villager. Until everyone agrees, how many actual color changes do you
+    expect? How many minutes if $r=b$ and both are large?
+
+- title: "The borrowed melody"
+  question: >-
+    Two drummers tap out $n$ beats each. Every beat is independently loud or
+    soft with equal probability. They can line up any contiguous stretch of one
+    performance with any stretch of the other. What’s the leading term in
+    probability of the longest exact match?
+
+- title: "The night shift"
+  question: >-
+    A counter starts at 1. Once per minute an independent fair coin either
+    doubles the counter or resets it to 1. How do the mean and median of the
+    largest value displayed in the first $n$ minutes grow with $n$?
+
+- title: "The longest walk"
+  question: >-
+    On a straight, mile-long road, $n$ riders and $n$ bikes all start at
+    independent, uniformly random locations. You assign each rider a different
+    bike to minimize the longest walk. How does the expected length of that walk
+    scale with $n$?
+
+- title: "A convincing shuffle"
+  question: >-
+    I shuffle $n$ distinct records so every record is equally likely to be in
+    every position. Each pair is equally likely to appear in either order. For
+    even $n$, how few different playlists can my shuffle produce?
+
+- title: "Two samples, one source"
+  question: >-
+    A fair coin decides whether two machines share one success rate or have
+    independent rates. Each rate is uniform on $[0,1]$. Trials are independent
+    given the rates. Each machine succeeds exactly $k$ times in $2k$ trials. How
+    fast does the posterior probability of separate rates shrink?
+
+- title: "A family of typos"
+  question: >-
+    A printer makes two copies of a clean page, then two copies of each copy,
+    and so on. Each copy inherits all existing typos and independently adds one
+    with probability $1/2$. What’s the probability that at least one page in
+    generation $n$ has at most one typo? Find its order as $n$ grows.
+
+- title: "The corner office"
+  question: >-
+    I mark $n$ independent uniform points in a unit square. For each point I
+    draw a rectangle with sides parallel to the square and opposite corners at
+    that point and the bottom left corner. How does the median area of the
+    smallest rectangle scale with $n$?
+
+- title: "The best paper award"
+  question: >-
+    Two reviewers independently rank the same $n$ papers in uniformly random
+    order. We reveal their top choices together, then their second choices, and
+    so on. How likely is it that their first overlap contains two papers? Find
+    the leading term as $n$ grows.
+
+- title: "The knockout bracket"
+  question: >-
+    In a knockout tournament, $2^k$ players compete for $k$ rounds with no byes.
+    Each loser draws an arrow to the player who beat them. Pick two distinct
+    players uniformly at random. What’s the probability they’re the same number
+    of arrows away from the champion?
+
+- title: "Through the bullseye"
+  question: >-
+    We put $n$ pins independently and uniformly on the rim of a disk of radius
+    one and stretch a thread between every pair. How close to the center does
+    the closest thread come? Find the limiting distribution of that distance
+    multiplied by $n^2$.
+
+- title: "The last envelope"
+  question: >-
+    I assign $n$ letters to their envelopes uniformly at random. I pick a random
+    envelope and, if necessary, swap its contents with the one holding its
+    letter. As $n$ grows, what’s the probability exactly two letters are now in
+    the right envelopes?
+
+- title: "Free seats"
+  question: >-
+    A row has $n$ empty seats. Each arriving guest chooses uniformly among empty
+    seats with no occupied neighbor. When nobody else can sit, what fraction of
+    seats do you expect to be occupied as $n$ grows?
+
+- title: "The picnic blanket"
+  question: >-
+    Raindrops land at $n$ independent uniform points on a square lawn of side
+    one. You can put a square blanket anywhere on the lawn with its sides
+    parallel to the edges. How large an area can you expect to cover without a
+    drop in the interior?
+
+- title: "The end of the bench"
+  question: >-
+    A bench holds $n$ people sitting at independent, uniformly random points
+    along its length. You sit where the distance to your nearest neighbor is
+    greatest. As $n$ grows, how fast does the probability that you sit at an end
+    go to zero?
+
+- title: "The smallest constellation"
+  question: >-
+    A star chart shows $n$ stars scattered independently and uniformly across
+    the unit square. You draw the smallest circle that encloses at least three
+    stars. As $n$ grows, how fast do the mean and median of its radius shrink?
+
+- title: "The sprinkler ring"
+  question: >-
+    On a circular lawn path of length one, $n$ sprinklers sit at independent
+    uniform locations. Each waters the next $1/n$ units clockwise. As $n$ grows,
+    what’s the order of the standard deviation of the fraction of the path that
+    stays dry?
+
+- title: "The missing seed"
+  question: >-
+    Each of $n$ labs reports an independent uniform score on $[0,1]$. One
+    uniformly chosen lab secretly takes a second independent draw and reports
+    only its higher score. Given the reports, what’s your best chance of
+    identifying that lab?
+
+- title: "The staircase"
+  question: >-
+    We each jump down a staircase from step 100 to step 0. Each jump lands on a
+    uniformly chosen lower step, independently of all other jumps. What’s the
+    probability that 100 and 0 are the only steps we both visit?
+
+- title: "The glass elevator"
+  question: >-
+    An elevator starts on floor $n$. Each trip it picks a floor uniformly from
+    all strictly lower floors, including floor zero. You learn that the ride
+    took exactly three trips to reach zero. For large $n$, what’s the chance the
+    first stop was above $\sqrt{n}$?
+
+- title: "The slowest checkout"
+  question: >-
+    A store has $n$ registers. Each serves two customers in succession. All
+    service times are independent exponential variables with mean one minute.
+    How long until all the registers are free? Find the first two growing terms
+    of the expected time.
+
+- title: "Coffee or tea?"
+  question: >-
+    A café puts two slips in a jar, one marked coffee and one marked tea. Each
+    customer draws a slip uniformly at random, puts it back and adds a copy. If
+    customers keep coming forever, what’s the probability the counts tie exactly
+    once more?
+
+- title: "One noisy bit"
+  question: >-
+    We each draw a number independently and uniformly from $[0,1]$. You send me
+    one bit about yours. An independent glitch flips it with probability $1/4$.
+    I guess whose number is larger. If we agree on a plan beforehand, what’s our
+    best chance of guessing right?
+
+- title: "The borrowed umbrella"
+  question: >-
+    You own $n$ umbrellas, all initially at home. You alternate trips between
+    home and work. It rains independently with probability $p$ on each trip, and
+    only then do you take an umbrella if one is available. In the long run,
+    which $p$ makes you get wet most often?
+
+- title: "The understudy"
+  question: >-
+    In a uniformly random ordering of $n$ actors with distinct heights, a
+    director picks everyone taller than all preceding actors, including the
+    first. One actor is then deleted uniformly at random. On a fresh scan of the
+    remaining line, what’s the expected number of newly selected actors?
+
+- title: "Last light on campus"
+  question: >-
+    At midnight $n$ windows are lit. Each minute we pick one of the $n$ windows
+    independently and uniformly and switch its light off if it’s on. We stop
+    when all are dark. How many windows do we expect to have picked exactly
+    once?
+
+- title: "The broken clock"
+  question: >-
+    A clock starts on time. Every minute it independently gains one second,
+    loses one second, or keeps the same offset, each equally likely. After $n$
+    minutes, how many different offsets has it displayed on average? Find the
+    leading constant.
+
+- title: "The last errand"
+  question: >-
+    A courier starts at the center of a star with $n$ spokes, each $n$ blocks
+    long. There’s a marker at every block, including the center and tips. She
+    walks from marker to marker, choosing uniformly among neighbors. How many
+    blocks does she expect to walk before visiting every outer tip?
+
+- title: "Who told you first?"
+  question: >-
+    One of $n$ people knows a secret. Each minute one person who knows it tells
+    someone who doesn’t, both chosen uniformly. You’re the original source. How
+    many people, on average, heard the secret through exactly two handoffs from
+    you? Find the leading term.
+
+- title: "Unreliable labels"
+  question: >-
+    Each of $n$ binary labels gets $m$ votes. All votes are independent and
+    correct with probability $3/4$. Let $m$ be the smallest odd integer above
+    $c\log n$. For which $c>0$ does majority vote recover all labels with
+    probability tending to one? Use natural logs.
+
+- title: "A shortcut home"
+  question: >-
+    A bug wanders among the corners of a cube, choosing uniformly among incident
+    edges at each step. You can add one extra edge between two nonadjacent
+    corners. Where should you add it to minimize the expected time from a fixed
+    corner to its opposite and back? Each edge takes one second.
+
+- title: "The last bite"
+  question: >-
+    We take turns eating a chocolate bar. On each turn, the player eats a
+    fraction of what’s left, drawn independently and uniformly from $[0,1]$. If
+    I go first and we keep going forever, what’s the probability you end up
+    eating more than I do?
+
+- title: "A family recipe"
+  question: >-
+    A recipe begins with equal amounts of two spices. Every day a cook chooses
+    one of them with a fresh fair coin and doubles its amount. After $n$ days,
+    how fast does the expected fraction of the less abundant spice go to zero?
+    Count a tie as one half.
+
+- title: "Mutual invitations"
+  question: >-
+    At a circular skating rink, $n$ skaters stand at independent uniform points
+    on the rim. Each invites their nearest neighbor to skate. What fraction of
+    the skaters do you expect to receive a reciprocal invitation? Does that
+    fraction concentrate around its mean?
+
+- title: "The vanishing ink"
+  question: >-
+    A page starts with $n$ dots. On each pass a copier independently drops each
+    remaining dot with probability $1/2$. What’s the probability that exactly
+    one dot disappears on the final pass? When $n=2^k$, find the limit as $k$
+    grows. A convergent series is fine.
+
+- title: "The final farewell"
+  question: >-
+    Each of $n$ people secretly picks another person independently and
+    uniformly. At the bell, everyone waves to their pick. As $n$ grows, what’s
+    the probability there is exactly one pair who wave to each other and no trio
+    who wave in a directed cycle?
+
+- title: "The last player"
+  question: >-
+    Each round, all remaining players flip independent fair coins. Only heads
+    stay, unless all flips are tails, in which case everyone stays. Starting
+    with $n$ players, how many individual flips do you expect before one
+    remains? Find the leading term and bound the error.
+
+- title: "The sticky doors"
+  question: >-
+    Each of $n$ sticky doors has a fixed chance of opening per push, drawn
+    independently and uniformly from $[0,1]$. Given these chances, pushes are
+    independent. You push each door until it opens. How does the median total
+    push count scale with $n$? What about the mean?
+
+- title: "The fading memory"
+  question: >-
+    Each morning you remember each of yesterday’s remembered facts independently
+    with probability $p$, then learn one new fact. Starting with none, what is
+    the limiting probability you remember exactly two facts? Assume $0<p<1$.
+
+- title: "Mirror beads"
+  question: >-
+    A necklace has $n$ beads, each independently black or white with equal
+    probability. What’s the expected number of starting beads from which the
+    next $k$ beads clockwise, including the starting bead, spell a palindrome?
+    If $n>2k$, what’s the variance?
+
+- title: "The last lead"
+  question: >-
+    A fair coin moves a token one step left or right on the integers. Starting
+    at zero, stop when the token reaches either $-a$ or $b$, for positive
+    integers $a,b$. Given that it finishes at $b$, what’s the distribution of
+    the number of returns to zero before stopping?
+
+- title: "The group photo"
+  question: >-
+    We line up $n$ couples in a uniformly random order of all $2n$ people. We
+    connect partners by semicircles above the line. Given that no semicircles
+    cross, what’s the expected number of couples standing side by side?
+
+- title: "Finding the misprint"
+  question: >-
+    A printer shuffles the numbers 1 through $n$ uniformly. I swap two uniformly
+    chosen distinct positions. Given that the swap added exactly one inversion
+    (a pair in decreasing order), what was the expected distance between the
+    positions? Find the leading term.
+
+- title: "Three chances to land"
+  question: >-
+    You take three independent jumps, each uniform on $[0,1]$, along a number
+    line starting at zero. After seeing each length you must decide whether to
+    skip that jump. You must skip exactly one. What’s the largest probability
+    you can finish within $1/4$ of 1?
+
+- title: "The airport signs"
+  question: >-
+    An airport corridor has $n$ signs. Each independently points left or right
+    with equal probability. You may flip every arrow in one contiguous block.
+    How does the expected maximum increase in the number of right-pointing
+    arrows scale with $n$?
+
+- title: "The missing minute"
+  question: >-
+    A simple symmetric random walk starts at zero and takes $2n$ steps of size
+    one. You’re told it finishes at zero. What’s the probability it spent
+    exactly half the time above zero? Count a step by the side on which its
+    midpoint lies.
+
+- title: "Overtime"
+  question: >-
+    Two teams start tied. Each point goes independently to either team with
+    equal probability. Play ends when someone leads by $n$. Given that the home
+    team wins, how many points did the losing team score after the final tie, on
+    average?
+
+- title: "The second-best ticket"
+  question: >-
+    Three prizes have independent uniform values on $[0,1]$. You see the values
+    in order and must accept or reject each immediately, taking exactly one.
+    What’s your best chance of taking the second-largest prize?
+
+- title: "The day of the rematch"
+  question: >-
+    Each day, $2n$ chess players split into pairs for one game, uniformly among
+    all pairings and independently across days. As $n$ grows, what’s the
+    limiting probability that no pair meets twice over the first three days?
+
+- title: "The repeated word"
+  question: >-
+    A monkey types A, B and C independently with equal probabilities. I write
+    down the first $k$ letters it types. I then wait for that exact word to end
+    a second time, allowing overlap. On average, how many additional letters
+    will the monkey type before I stop?
+
+- title: "The neighborhood bakery"
+  question: >-
+    Every house in a row of $n$ houses independently opens a bakery with
+    probability $1/2$. Each house without a bakery buys from the nearest one,
+    splitting ties evenly. Conditional on at least one bakery, how does the
+    busiest bakery’s expected number of customers grow with $n$?
+
+- title: "The wandering spotlight"
+  question: >-
+    A spotlight covers exactly half of a circular stage. Each night its
+    direction is independently uniform. Starting with night one, how many nights
+    do you expect to wait until every point on the rim has been lit at least
+    twice?
+
+- title: "The rumor mill"
+  question: >-
+    Each of $n$ students independently picks one of the other students uniformly
+    and always forwards rumors to that person. A rumor starts with you and stops
+    when it reaches someone who’s heard it. Given it returns to you, how many
+    people heard it on average, to leading order?
+
+- title: "The repeating shuffle"
+  question: >-
+    I shuffle $n$ cards uniformly at random, then repeat that exact permutation
+    forever. Two cards are partners if, after some shuffle, each is in the
+    other’s original spot. As $n$ grows, what do the mean and variance of the
+    fraction of cards with a partner approach?
+
+- title: "A polygon of lights"
+  question: >-
+    A city lights up $n$ independent uniform points on the rim of a circular
+    lake of radius one. A boat visits them in clockwise order along straight
+    lines, then returns to the start. What’s the leading term of the expected
+    area of lake outside its route?
+
+- title: "The shared birthday"
+  question: >-
+    There are $n$ equally likely birthdays. People arrive one by one with
+    independent birthdays. I stop at the first birthday shared by three people.
+    How many birthdays are shared by exactly two people then, on average? Find
+    the leading term as $n$ grows.
+
+- title: "Six seals"
+  question: >-
+    Six seals surface at independent, uniformly random points around the rim of
+    a circular pool. You’re at the center with a camera that sees 180°. What’s
+    the probability you can get at least five seals in one shot?
+
+- title: "The chosen head"
+  question: >-
+    A fair coin is tossed $n$ times, with $n>1$. I pick one of the heads
+    uniformly at random and tell you its position. If there are no heads, we
+    start over. How does the chance the next position clockwise is also heads
+    differ from $1/2$? Treat the tosses as a circle.
+
+- title: "Catching the train"
+  question: >-
+    A traveler starts $n$ blocks from the station. Each minute she walks one
+    block toward it with probability $1/2+1/(2n)$, otherwise away,
+    independently. As $n$ grows, does the standard deviation of her arrival time
+    become negligible relative to its mean? Find the limiting ratio.
+
+- title: "The generous editor"
+  question: >-
+    I draw $n$ independent scores uniformly from $[0,1]$, with $n$ even. You see
+    only the higher of two distinct entries chosen uniformly at random. You
+    guess whether that score ranks in the top half of all $n$. How fast does the
+    best possible error rate shrink?
