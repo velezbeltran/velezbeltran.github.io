@@ -1,7 +1,7 @@
 ---
 title: CV
 layout: cv
-description: Academic background and selected publications of Nicolas Beltran-Velez.
+description: Academic background and publications and preprints of Nicolas Beltran-Velez.
 ---
 
 ## Education

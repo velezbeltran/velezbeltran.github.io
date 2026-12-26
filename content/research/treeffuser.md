@@ -1,7 +1,8 @@
 ---
 title: "Treeffuser: Probabilistic Predictions via Conditional Diffusions with Gradient-Boosted Trees"
 year: 2024
-weight: 1
+weight: 3
+topics: ["Generative models"]
 venue: "NeurIPS 2024"
 authors: "**N. Beltran-Velez**⁎, A. Grande⁎, A. Nazaret⁎, A. Kucukelbir, D. Blei"
 fullauthors: "**Nicolas Beltran-Velez**⁎, Alessandro Antonio Grande⁎, Achille Nazaret⁎, Alp Kucukelbir, David Blei"

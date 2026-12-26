@@ -18,5 +18,5 @@
 <rect x="179.5" y="113" width="7" height="110" fill="#bc4d2b"/>
 <rect x="190" y="106" width="7" height="110" fill="#bc4d2b"/>
 <rect x="200.5" y="109" width="7" height="110" fill="#bc4d2b"/>
-<rect x="211" y="107" width="7" height="110" fill="#bc4d2b"/><rect y="120" width="240" height="34" fill="#f5e6df"/><path d="M17 120H225 M167 120V25" stroke="#633e32" stroke-width="2" stroke-dasharray="210 0 4 4"/>
+<rect x="211" y="107" width="7" height="110" fill="#bc4d2b"/><rect y="120" width="240" height="34" fill="#f5e6df"/><path d="M17 120H225" stroke="#633e32" stroke-width="2"/><path d="M167 120V25" stroke="#633e32" stroke-width="2" stroke-dasharray="4 4"/>
 </svg>

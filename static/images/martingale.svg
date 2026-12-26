@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 154">
+<rect width="240" height="154" fill="#e3eceb" stroke="none"/>
+<g fill="none" stroke="#306f6a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M24 77H216" stroke-width="1.5" stroke-dasharray="5 6"/>
+<path fill="none" stroke-width="1.6" stroke="#397979" stroke-opacity="0.62" d="M24 77L40 65L56 72L72 53L88 42L104 56L120 57L136 37L152 36L168 51L184 44L200 26L216 34"/>
+<path fill="none" stroke-width="1.6" stroke="#397979" stroke-opacity="0.62" d="M24 77L40 71L56 54L72 65L88 73L104 55L120 47L136 63L152 63L168 44L184 45L200 61L216 53"/>
+<path fill="none" stroke-width="1.6" stroke="#397979" stroke-opacity="0.62" d="M24 77L40 70L56 83L72 70L88 57L104 71L120 78L136 61L152 56L168 73L184 72L200 54L216 58"/>
+<path fill="none" stroke-width="3" stroke="#bc542c" opacity="1" d="M24 77L40 82L56 66L72 75L88 89L104 76L120 65L136 81L152 88L168 70L184 68L200 86L216 84"/>
+<path fill="none" stroke-width="1.6" stroke="#397979" stroke-opacity="0.62" d="M24 77L40 75L56 94L72 88L88 73L104 85L120 99L136 85L152 77L168 94L184 100L200 82L216 83"/>
+<path fill="none" stroke-width="1.6" stroke="#397979" stroke-opacity="0.62" d="M24 77L40 93L56 78L72 86L88 104L104 97L120 85L136 99L152 111L168 97L184 92L200 110L216 114"/>
+<path fill="none" stroke-width="1.6" stroke="#397979" stroke-opacity="0.62" d="M24 77L40 80L56 103L72 104L88 90L104 100L120 118L136 110L152 99L168 115L184 126L200 112L216 108"/>
+<circle cx="24" cy="77" r="5" fill="#306f6a"/>
+</g>
+</svg>

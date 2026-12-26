@@ -1,9 +1,31 @@
 {{ define "main" }}
-<div class="section-head"><h1>{{ .Title }}</h1>{{ if eq .Section "posts" }}<a href="/posts/index.xml">{{ partial "icon.html" "rss" }} Subscribe</a>{{ end }}</div>
 {{ if eq .Section "research" }}
-  {{ range .RegularPages.ByParam "year" | collections.Reverse }}{{ partial "paper.html" . }}{{ end }}
-  <small class="equal">⁎ Equal contribution</small>
+  <div class="section-head">
+    <h1>Research</h1>
+    <a href="{{ site.Params.scholar }}">Google Scholar <span>↗</span></a>
+  </div>
+  {{ $topics := slice }}
+  {{ range .RegularPages }}
+    {{ with .Params.topics }}{{ $topics = $topics | append . }}{{ end }}
+  {{ end }}
+  <div class="filters" hidden>
+    <input type="search" aria-label="Search publications" placeholder="Search papers, authors or venues">
+    <select aria-label="Filter by research topic">
+      <option value="">All topics</option>
+      {{ range $topics | uniq | sort }}<option>{{ . }}</option>{{ end }}
+    </select>
+    <button type="button" hidden>Clear</button>
+  </div>
+  <div class="results"><span role="status">{{ len .RegularPages }} papers</span><small>⁎ Equal contribution</small></div>
+  {{ range .RegularPages.GroupByParam "year" "desc" }}
+    <section class="year">
+      <h2>{{ .Key }}</h2>
+      {{ range .Pages }}{{ partial "paper.html" . }}{{ end }}
+    </section>
+  {{ end }}
+  <script src="/papers.js" defer></script>
 {{ else }}
+  <div class="section-head"><h1>{{ .Title }}</h1><a href="/posts/index.xml">{{ partial "icon.html" "rss" }} Subscribe</a></div>
   {{ range .RegularPages.ByDate.Reverse }}{{ partial "post.html" . }}{{ end }}
 {{ end }}
 {{ end }}

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 154">
+<rect width="240" height="154" fill="#f6edde" stroke="none"/>
+<g fill="none" stroke="#714839" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<g stroke="none">
+<rect x="20" y="35" width="15" height="15" rx="2" fill="#edce9f"/>
+<rect x="37" y="35" width="15" height="15" rx="2" fill="#e7bb7c"/>
+<rect x="54" y="35" width="15" height="15" rx="2" fill="#e7bb7c"/>
+<rect x="71" y="35" width="15" height="15" rx="2" fill="#e7bb7c"/>
+<rect x="88" y="35" width="15" height="15" rx="2" fill="#edce9f"/>
+<rect x="20" y="52" width="15" height="15" rx="2" fill="#e7bb7c"/>
+<rect x="37" y="52" width="15" height="15" rx="2" fill="#e7bb7c"/>
+<rect x="54" y="52" width="15" height="15" rx="2" fill="#b95632"/>
+<rect x="71" y="52" width="15" height="15" rx="2" fill="#e7bb7c"/>
+<rect x="88" y="52" width="15" height="15" rx="2" fill="#e7bb7c"/>
+<rect x="20" y="69" width="15" height="15" rx="2" fill="#edce9f"/>
+<rect x="37" y="69" width="15" height="15" rx="2" fill="#b95632"/>
+<rect x="54" y="69" width="15" height="15" rx="2" fill="#b95632"/>
+<rect x="71" y="69" width="15" height="15" rx="2" fill="#b95632"/>
+<rect x="88" y="69" width="15" height="15" rx="2" fill="#edce9f"/>
+<rect x="20" y="86" width="15" height="15" rx="2" fill="#5d928b"/>
+<rect x="37" y="86" width="15" height="15" rx="2" fill="#5d928b"/>
+<rect x="54" y="86" width="15" height="15" rx="2" fill="#426b74"/>
+<rect x="71" y="86" width="15" height="15" rx="2" fill="#5d928b"/>
+<rect x="88" y="86" width="15" height="15" rx="2" fill="#5d928b"/>
+<rect x="20" y="103" width="15" height="15" rx="2" fill="#426b74"/>
+<rect x="37" y="103" width="15" height="15" rx="2" fill="#426b74"/>
+<rect x="54" y="103" width="15" height="15" rx="2" fill="#426b74"/>
+<rect x="71" y="103" width="15" height="15" rx="2" fill="#426b74"/>
+<rect x="88" y="103" width="15" height="15" rx="2" fill="#5d928b"/>
+</g>
+<path d="M112 77H130L125 72M130 77L125 82"/>
+<circle cx="181" cy="68" r="29" fill="#ca6039" stroke="none"/>
+<path d="M142 88Q161 74 179 88T220 88V117H142Z" fill="#5f9791" stroke="none"/>
+<path d="M142 104Q158 88 178 103T220 100V117H142Z" fill="#3c6870" stroke="none"/>
+</g>
+</svg>

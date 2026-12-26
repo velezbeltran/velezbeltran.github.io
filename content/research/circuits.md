@@ -1,14 +1,15 @@
 ---
 title: "Hypothesis Testing the Circuit Hypothesis in LLMs"
 year: 2024
-weight: 3
+weight: 6
+topics: ["Language models"]
 venue: "NeurIPS 2024"
 authors: "C. Shi⁎, **N. Beltran-Velez**⁎, A. Nazaret⁎, C. Zheng⁎, et al."
 fullauthors: "Claudia Shi⁎, **Nicolas Beltran-Velez**⁎, Achille Nazaret⁎, Carolina Zheng⁎, Adrià Garriga-Alonso, Andrew Jesson, Maggie Makar, David M. Blei"
 figure: circuits
 paper: https://proceedings.neurips.cc/paper_files/paper/2024/hash/abccb8a90b30d45b948360ba41f5a20f-Abstract.html
 code: https://github.com/blei-lab/circuitry
-selected: true
+selected: false
 description: How much of a language model’s behavior can a small subnetwork explain?
 ---
 

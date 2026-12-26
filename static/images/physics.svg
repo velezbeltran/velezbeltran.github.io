@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 154">
+<rect width="240" height="154" fill="#e5edf7" stroke="none"/>
+<g fill="none" stroke="#355274" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M20 125H220M24 36Q49 38 78 118Q115 4 151 118Q174 54 199 118" stroke-dasharray="4 4" stroke-width="1.5"/>
+<circle cx="24" cy="36" r="7" fill="#7b99b8" opacity="0.65"/>
+<circle cx="42" cy="47" r="7" fill="#7b99b8" opacity="0.65"/>
+<circle cx="60" cy="76" r="7" fill="#7b99b8" opacity="0.65"/>
+<circle cx="78" cy="118" r="7" fill="#7b99b8" opacity="0.65"/>
+<circle cx="96" cy="76" r="7" fill="#7b99b8" opacity="0.65"/>
+<circle cx="115" cy="61" r="7" fill="#c85a36" opacity="1"/>
+<circle cx="133" cy="76" r="7" fill="#7b99b8" opacity="0.65"/>
+<circle cx="151" cy="118" r="7" fill="#7b99b8" opacity="0.65"/>
+<circle cx="163" cy="94" r="7" fill="#7b99b8" opacity="0.65"/>
+<circle cx="175" cy="86" r="7" fill="#7b99b8" opacity="0.65"/>
+<circle cx="187" cy="94" r="7" fill="#7b99b8" opacity="0.65"/>
+<circle cx="199" cy="118" r="7" fill="#7b99b8" opacity="0.65"/>
+<path d="M110 32H141L134 26M141 32L134 38" stroke="#ae4e2c"/>
+</g>
+</svg>

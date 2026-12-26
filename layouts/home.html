@@ -6,16 +6,23 @@
     {{ partial "contact.html" . }}
   </div>
   <div class="portrait">
-    <img src="/images/profile_picture_high_res.png" alt="Illustration of Nicolas Beltran-Velez" width="1080" height="1037">
+    <img src="/images/profile_picture_high_res.png" alt="Illustration of Nicolas Beltran-Velez wearing glasses" width="1080" height="1037">
     <svg viewBox="0 0 300 300" aria-hidden="true">
       <path d="M29 87q-8 -1 -17 -7m28 -11 -11 -13m25 3 -5 -17" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round"/>
       <path d="M262 214q2 20 17 22 -15 2 -17 21 -2 -19 -16 -21 14 -2 16 -22M283 198q1 11 10 13 -9 1 -10 12 -2 -11 -10 -12 8 -2 10 -13" fill="currentColor"/>
     </svg>
   </div>
 </section>
-<div class="section-head"><h2>Selected research</h2><a href="/research/">All research <span>→</span></a></div>
-{{ range where (site.GetPage "/research").RegularPages "Params.selected" true }}
-  {{ partial "paper.html" . }}
+{{ $papers := (site.GetPage "/research").RegularPages }}
+<div class="section-head"><h2>Publications</h2><a href="/research/">Browse all {{ len $papers }} <span>→</span></a></div>
+<div class="featured">
+  {{ range where $papers "Params.selected" true }}{{ partial "paper.html" . }}{{ end }}
+</div>
+{{ range (where $papers "Params.selected" "ne" true).ByParam "year" | collections.Reverse }}
+  <div class="citation">
+    <a href="{{ .RelPermalink }}">{{ .Title }}</a>
+    <span>{{ .Params.venue }}</span>
+  </div>
 {{ end }}
 <small class="equal">⁎ Equal contribution</small>
 <div class="section-head"><h2>Recent writing</h2><a href="/posts/">All posts <span>→</span></a></div>

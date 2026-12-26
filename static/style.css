@@ -140,3 +140,43 @@ footer svg { width: 15px }
 }
 .demo { display:block; width:100%; border:0; padding:24px; background:var(--panel); border-radius:12px; color-scheme: inherit }
 .equal { display: block; margin-top: 10px; font: 13px/1.5 system-ui, sans-serif; color: var(--muted) }
+
+/* Homepage highlights and compact publication index */
+.featured { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 26px; border-bottom: 1px solid var(--line) }
+.featured .paper { display: flex; flex-direction: column; align-items: stretch; border: 0; gap: 18px }
+.featured .paper > div { display: flex; flex: 1; flex-direction: column }
+.featured .paper h3 { font-size: 21px }
+.featured .authors { font-size: 14px; margin-bottom: 15px }
+.featured .links { margin-top: auto }
+.featured .question { display: none }
+.citation { display: flex; gap: 22px; justify-content: space-between; align-items: baseline; padding: 16px 0; border-bottom: 1px solid var(--line) }
+.citation a { color: var(--ink); font: 19px/1.35 var(--serif); text-decoration: none }
+.citation a:hover { color: var(--rust) }
+.citation span { color: var(--muted); font-size: 13px; flex-shrink: 0 }
+
+/* Research archive */
+.filters { display: flex; gap: 12px; margin: 24px 0 12px }
+.filters input,.filters select { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; font: inherit; font-size: 15px; color: var(--ink); padding: 10px 12px }
+.filters input { min-width: 0; flex: 1 }
+.filters input::placeholder { color: var(--muted) }
+.filters button { color: var(--rust); font-size: 14px }
+.results { display: flex; justify-content: space-between; align-items: baseline; color: var(--muted); font-size: 15px }
+.year { margin-top: 34px }
+.year h2 { padding-bottom: 12px; border-bottom: 1px solid var(--line) }
+.question { margin: 8px 0; line-height: 1.45; font-size: 16px }
+[hidden] { display: none !important }
+@media(max-width: 760px) {
+  .featured { display: block; border: 0 }
+  .featured .paper { display: grid; border-bottom: 1px solid var(--line) }
+  .featured .authors { margin-bottom: 8px }
+  .citation { display: grid; gap: 5px }
+  .citation span { grid-row: 1 }
+}
+@media(max-width: 620px) {
+  .featured .paper,.featured .paper > div { display: block }
+  .filters { display: grid; grid-template-columns: 1fr auto }
+  .filters input { grid-column: 1/-1 }
+  .filters select { min-width: 0 }
+  .citation a { font-size: 18px }
+  .question { font-size: 15px }
+}

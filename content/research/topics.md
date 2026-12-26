@@ -1,14 +1,15 @@
 ---
 title: "Model Directions, Not Words: Mechanistic Topic Models Using Sparse Autoencoders"
 year: 2026
-weight: 2
-venue: "TACL · Accepted"
+weight: 4
+topics: ["Language models"]
+venue: "TACL 2026"
 authors: "C. Zheng⁎, **N. Beltran-Velez**⁎, S. Karlekar⁎, C. Shi, et al."
 fullauthors: "Carolina Zheng⁎, **Nicolas Beltran-Velez**⁎, Sweta Karlekar⁎, Claudia Shi, Achille Nazaret, Asif Mallik, Amir Feder, David M. Blei"
 figure: topics
-paper: https://arxiv.org/abs/2507.23220
+paper: https://aclanthology.org/2026.tacl-1.99/
 code: https://github.com/blei-lab/mechanistic-topic-models
-selected: true
+selected: false
 description: Can features inside a language model reveal the themes of a document?
 ---
 
