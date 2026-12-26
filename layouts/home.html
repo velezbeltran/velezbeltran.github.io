@@ -7,16 +7,30 @@
   </div>
   <img class="portrait" src="/images/profile_picture_high_res.png" alt="Illustration of Nicolas Beltran-Velez wearing glasses" width="1080" height="1037">
 </section>
+{{ with site.GetPage "/posts" }}
+  {{ if .RegularPages }}
+    <section aria-labelledby="writing">
+      <div class="section-head">
+        <h2 id="writing">Recent writing</h2>
+        <a href="{{ .RelPermalink }}">All posts <span aria-hidden="true">→</span></a>
+      </div>
+      {{ range first 3 .RegularPages.ByDate.Reverse }}{{ partial "post.html" . }}{{ end }}
+    </section>
+  {{ end }}
+{{ end }}
+{{ $research := site.GetPage "/research" }}
 <section class="publications" aria-labelledby="publications">
   <div class="section-head">
-    <h2 id="publications">Publications</h2>
-    <a href="/research/">Search &amp; filter <span aria-hidden="true">→</span></a>
+    <h2 id="publications">Selected publications</h2>
+    <a href="{{ $research.RelPermalink }}">All {{ len $research.RegularPages }} papers <span aria-hidden="true">→</span></a>
   </div>
-  {{ range (site.GetPage "/research").RegularPages.GroupByParam "year" "desc" }}
-    {{ range .Pages }}{{ partial "paper.html" . }}{{ end }}
+  {{ range .Params.selectedPapers }}
+    {{ with $research.GetPage . }}
+      {{ partial "paper.html" . }}
+    {{ else }}
+      {{ errorf "Unknown paper in content/_index.md: %s" . }}
+    {{ end }}
   {{ end }}
   <small class="equal">⁎ Equal contribution</small>
 </section>
-<div class="section-head"><h2>Recent writing</h2><a href="/posts/">All posts <span>→</span></a></div>
-{{ range first 3 (site.GetPage "/posts").RegularPages.ByDate.Reverse }}{{ partial "post.html" . }}{{ end }}
 {{ end }}

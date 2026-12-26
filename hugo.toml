@@ -3,9 +3,11 @@ languageCode = "en-us"
 title = "Nicolas Beltran-Velez"
 disableKinds = ["taxonomy", "term"]
 enableRobotsTXT = true
+# Set to [] to restore the blog, including navigation, recent writing and RSS.
+ignoreFiles = ['(^|/)posts(/|$)']
 
 [params]
-description = "Nicolas Beltran-Velez, PhD student in machine learning at Columbia University. Research and notes on generative models, interpretability and probability."
+description = "Nicolas Beltran-Velez, PhD student in machine learning at Columbia University. Research on generative models, interpretability and probability."
 email = "nb2838@columbia.edu"
 github = "https://github.com/velezbeltran"
 scholar = "https://scholar.google.com/citations?user=xK82eDcAAAAJ"

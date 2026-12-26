@@ -62,7 +62,7 @@ nav [aria-current] { color: var(--rust); border-color: currentColor }
 .contact, .links { gap: 10px 23px; flex-wrap: wrap; font-size: 15px; font-weight: 500; color: var(--ink) }
 .contact { margin-top: 25px }
 .contact a,.links a,footer a,.section-head a { display: inline-flex; align-items: center; gap: 7px }
-.section-head { margin-top: 62px; border-bottom: 1px solid var(--line); padding-bottom: 15px; align-items: baseline }
+.section-head { margin-top: 62px; border-bottom: 1px solid var(--line); padding-bottom: 15px; align-items: baseline; flex-wrap: wrap; gap: 6px 14px }
 .section-head a,.links { color: var(--rust); font-size: 14px; font-weight: 500 }
 .section-head a span { font-size: 19px; line-height: 1 }
 .section-head a:hover,.links a:hover { text-decoration: underline }

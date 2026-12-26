@@ -10,7 +10,8 @@
   <meta property="og:title" content="{{ $title }}">
   <meta property="og:description" content="{{ .Description | default site.Params.description }}">
   <meta property="og:image" content="{{ "images/profile_picture_high_res.png" | absURL }}">
-  <link rel="alternate" type="application/rss+xml" href="/posts/index.xml" title="Blog">
+  {{ $blog := site.GetPage "/posts" }}
+  {{ with $blog }}<link rel="alternate" type="application/rss+xml" href="/posts/index.xml" title="Blog">{{ end }}
   <script>
     try { document.documentElement.dataset.theme = localStorage.getItem("theme") || "" } catch {}
   </script>
@@ -21,14 +22,19 @@
   <header class="wrap">
     <a class="brand" href="/" aria-label="{{ site.Title }} homepage">NBV</a>
     <nav aria-label="Main">
-      {{ range slice site.Home (site.GetPage "/research") (site.GetPage "/posts") }}
+      {{ $pages := slice site.Home (site.GetPage "/research") }}
+      {{ with $blog }}{{ $pages = $pages | append . }}{{ end }}
+      {{ range $pages }}
         <a href="{{ .RelPermalink }}" {{ if eq . $ }}aria-current="page"{{ else if .IsAncestor $ | and (not .IsHome) }}aria-current="true"{{ end }}>{{ if .IsHome }}Home{{ else }}{{ .Title }}{{ end }}</a>
       {{ end }}
       <button id="theme" hidden aria-label="Toggle dark mode">{{ partial "icon.html" "moon" }}{{ partial "icon.html" "sun" }}</button>
     </nav>
   </header>
   <main id="main" class="wrap">{{ block "main" . }}{{ end }}</main>
-  <footer class="wrap"><span>© {{ now.Year }} {{ site.Title }}</span><a href="/posts/index.xml">{{ partial "icon.html" "rss" }} RSS</a></footer>
+  <footer class="wrap">
+    <span>© {{ now.Year }} {{ site.Title }}</span>
+    {{ with $blog }}<a href="/posts/index.xml">{{ partial "icon.html" "rss" }} RSS</a>{{ end }}
+  </footer>
   <script>
     const root = document.documentElement, button = document.querySelector("#theme");
     button.hidden = false;
