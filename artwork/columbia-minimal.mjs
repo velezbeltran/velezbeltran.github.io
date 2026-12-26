@@ -3,7 +3,7 @@
 // node columbia-minimal.mjs --png   also renders a PNG using ImageMagick 7.
 import { writeFileSync } from 'node:fs';
 import { execFileSync } from 'node:child_process';
-import { fileURLToPath } from 'node:url';
+import { fileURLToPath, pathToFileURL } from 'node:url';
 
 const width = 1500;
 const sky = '#fff4e2', stone = '#f3dcb7', sand = '#dfbc8c', clay = '#be6446';
@@ -105,9 +105,15 @@ group('id="alma-mater"', () => {
 });
 svg.push('</svg>');
 
-const output = ext => fileURLToPath(new URL('columbia-minimal.' + ext, import.meta.url));
-writeFileSync(output('svg'), svg.join('\n') + '\n');
-if (process.argv.includes('--png')) {
-  execFileSync('magick', ['-background', sky, '-density', '288', output('svg'),
-    '-resize', width + 'x', '-alpha', 'off', '-depth', '8', '-strip', 'PNG24:' + output('png')]);
+export const scene = svg.slice(3, -1).join('\n');
+export const palette = [sky, stone, sand, clay, sage, leaf, pine, bronze];
+export const documentSVG = svg.join('\n') + '\n';
+
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
+  const output = ext => fileURLToPath(new URL('columbia-minimal.' + ext, import.meta.url));
+  writeFileSync(output('svg'), documentSVG);
+  if (process.argv.includes('--png')) {
+    execFileSync('magick', ['-background', sky, '-density', '288', output('svg'),
+      '-resize', width + 'x', '-alpha', 'off', '-depth', '8', '-strip', 'PNG24:' + output('png')]);
+  }
 }

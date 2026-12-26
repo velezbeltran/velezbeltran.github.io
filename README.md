@@ -24,7 +24,9 @@ The homepage uses a static SVG. Link previews use the matching PNG. Both are che
 - Edit the palette, glasses or paths in `artwork/portrait.mjs`. Run `node artwork/portrait.mjs --site --png` to refresh both website files.
 - Run `node artwork/columbia-minimal.mjs --png` for the simplified 1500 × 500 Low Plaza banner. The more detailed version is available with `node artwork/columbia.mjs --png`. Add `--quiet` to that version to omit the students.
 
-Each script works independently with Node 18 or newer. Without flags, each writes an SVG next to the script. The optional `--png` flag requires ImageMagick 7.
+- Run `node artwork/columbia-diffusion.mjs --png` to make two 1500 × 500 banners. One shows Low Plaza emerging from noise across a single scene. The other shows four stages of denoising a point cloud. Both reuse the palette and geometry in `artwork/columbia-minimal.mjs`.
+
+Use Node 18 or newer. Without flags, the scripts write SVGs beside the source. ImageMagick 7 is required for PNG exports and for sampling the campus in the diffusion script.
 
 ## Publish
 
