@@ -1,5 +1,5 @@
 :root {
-  color-scheme: light;
+  color-scheme: only light;
   --bg: #fdfbf7;
   --ink: #28251f;
   --body: #423e39;
@@ -8,21 +8,6 @@
   --line: #e5ded4;
   --panel: #f6f1e9;
   --serif: Georgia, "Times New Roman", serif;
-}
-:root[data-theme="dark"] { color-scheme: dark }
-@media(prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) { color-scheme: dark }
-}
-@supports(color: light-dark(white,black)) {
-  :root {
-    --bg: light-dark(#fdfbf7, #211f1c);
-    --ink: light-dark(#28251f, #faf5ed);
-    --body: light-dark(#423e39, #ded8cf);
-    --muted: light-dark(#69645e, #c1b8ad);
-    --rust: light-dark(#a23f20, #ffab86);
-    --line: light-dark(#e5ded4, #423e38);
-    --panel: light-dark(#f6f1e9, #302c28);
-  }
 }
 * { box-sizing: border-box }
 body { margin: 0; background: var(--bg); color: var(--body); font: 17px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; -webkit-font-smoothing: antialiased }
@@ -46,15 +31,6 @@ header { height: 90px }
 nav { gap: 32px; font-size: 15px; font-weight: 500 }
 nav a { padding-block: 5px; border-bottom: 2px solid transparent }
 nav [aria-current] { color: var(--rust); border-color: currentColor }
-#theme { border-left: 1px solid var(--line); padding-left: 24px; line-height: 1; margin-left: -7px }
-#theme:hover { color: var(--rust) }
-#theme svg { width: 21px; height: 21px }
-.sun,[data-theme=dark] .moon { display: none }
-[data-theme=dark] .sun { display: block }
-@media(prefers-color-scheme: dark) {
-  :root:not([data-theme=light]) .sun { display: block }
-  :root:not([data-theme=light]) .moon { display: none }
-}
 .intro { display: grid; grid-template-columns: 1fr 29%; align-items: center; gap: 6%; padding: 54px 0 12px }
 .intro h1 { margin-bottom: 21px }
 .intro p { margin: 0 0 13px; font-size: 18px; line-height: 1.62 }
@@ -73,7 +49,7 @@ nav [aria-current] { color: var(--rust); border-color: currentColor }
 .authors, time, .post p { font-size: 15px; line-height: 1.6; margin: 6px 0 0; color: var(--muted) }
 .authors strong { font-weight: 600; color: var(--body) }
 .links { margin-top: 9px; gap: 20px }
-.links svg { width: 16px }
+.links svg { width: 16px; height: 16px }
 .links .x-post { min-width: 28px; min-height: 28px; justify-content: center; margin: -2px -6px }
 .links .x-post:hover { color: var(--ink) }
 .post { align-items: baseline }
@@ -106,7 +82,6 @@ footer svg { width: 15px }
   header { height: 70px }
   .brand { font-size: 20px }
   nav { font-size: 14px; gap: clamp(11px,4vw,21px) }
-  #theme { padding-left: 0; border: none; margin-left: 0 }
   .intro { display: flex; flex-direction: column-reverse; align-items: start; gap: 20px; padding: 22px 0 0 }
   .portrait { width: 126px; margin: 0 auto }
   .intro h1 { font-size: clamp(28px,8.6vw,40px); margin-bottom: 16px; text-align: center }
@@ -116,8 +91,20 @@ footer svg { width: 15px }
   .contact { margin-top: 20px; gap: 10px 15px }
   .contact a { gap: 5px; font-size: 13px }
   .contact svg { width: 16px }
-  .paper { display: block; padding: 22px 0 }
-  .paper img { float: right; width: 27%; margin: 2px 0 10px 14px }
+  /* Pair the artwork with the heading. Give authors and links full rows. */
+  .paper {
+    grid-template-columns: clamp(78px, 27vw, 126px) minmax(0, 1fr);
+    gap: 0 clamp(12px, 3.6vw, 18px);
+    padding: 21px 0;
+  }
+  .paper img { border-radius: 8px }
+  .paper-info { display: contents }
+  .paper-info:only-child .paper-heading, .paper .authors, .paper .links { grid-column: 1 / -1 }
+  .paper h3 { font-size: clamp(18px, 5vw, 20px); overflow-wrap: anywhere }
+  .paper .authors { margin-top: 11px; text-wrap: pretty }
+  .paper .links { flex-wrap: wrap; margin-top: 5px; row-gap: 0 }
+  .paper .links a { min-height: 34px }
+  .paper .links .x-post { min-width: 34px; margin: 0 -9px }
   .venue { font-size: 11px }
   .post { display: block; padding: 18px 0 }
   .post h3 { margin-top: 6px }
@@ -128,7 +115,6 @@ footer svg { width: 15px }
 }
 @media print {
   header, footer { display: none }
-  :root { color-scheme: light !important }
   .wrap,.reading { padding: 0; margin: auto; max-width: none }
 }
 .demo { display:block; width:100%; border:0; padding:24px; background:var(--panel); border-radius:12px; color-scheme: inherit }

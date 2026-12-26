@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
+  <meta name="color-scheme" content="only light">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   {{ $title := cond .IsHome site.Title (printf "%s · %s" .Title site.Title) }}
   {{ $description := .Description | default site.Params.description }}
@@ -16,9 +17,6 @@
   <meta property="og:image" content="{{ "images/profile_picture_high_res.png" | absURL }}">
   {{ $blog := site.GetPage "/posts" }}
   {{ with $blog }}<link rel="alternate" type="application/rss+xml" href="/posts/index.xml" title="Blog">{{ end }}
-  <script>
-    try { document.documentElement.dataset.theme = localStorage.getItem("theme") || "" } catch {}
-  </script>
   {{ $css := resources.FromString "style.css" (readFile "static/style.css") | fingerprint }}
   <link rel="stylesheet" href="{{ $css.RelPermalink }}">
 </head>
@@ -32,7 +30,6 @@
       {{ range $pages }}
         <a href="{{ .RelPermalink }}" {{ if eq . $ }}aria-current="page"{{ else if .IsAncestor $ | and (not .IsHome) }}aria-current="true"{{ end }}>{{ if .IsHome }}Home{{ else }}{{ .Title }}{{ end }}</a>
       {{ end }}
-      <button id="theme" hidden aria-label="Toggle dark mode">{{ partial "icon.html" "moon" }}{{ partial "icon.html" "sun" }}</button>
     </nav>
   </header>
   <main id="main" class="wrap">{{ block "main" . }}{{ end }}</main>
@@ -40,13 +37,5 @@
     <span>© {{ now.Year }} {{ site.Title }}</span>
     {{ with $blog }}<a href="/posts/index.xml">{{ partial "icon.html" "rss" }} RSS</a>{{ end }}
   </footer>
-  <script>
-    const root = document.documentElement, button = document.querySelector("#theme");
-    button.hidden = false;
-    button.onclick = () => {
-      root.dataset.theme = getComputedStyle(root).colorScheme === "dark" ? "light" : "dark";
-      try { localStorage.setItem("theme", root.dataset.theme) } catch {}
-    };
-  </script>
 </body>
 </html>

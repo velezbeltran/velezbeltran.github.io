@@ -1,8 +1,10 @@
 <article class="paper" data-authors="{{ .Params.fullauthors | markdownify | plainify }}" data-topics="{{ delimit (.Params.topics | default slice) "|" }}">
-  {{ with .Params.figure }}<img src="/images/{{ . }}.svg" width="180" height="118" alt="">{{ end }}
-  <div>
-    <div class="venue">{{ .Params.venue }}</div>
-    <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+  {{ with .Params.figure }}<img src="/images/{{ . }}.svg" width="240" height="154" alt="">{{ end }}
+  <div class="paper-info">
+    <div class="paper-heading">
+      <div class="venue">{{ .Params.venue }}</div>
+      <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+    </div>
     <div class="authors">{{ .Params.authors | markdownify }}</div>
     {{ partial "links.html" . }}
   </div>
