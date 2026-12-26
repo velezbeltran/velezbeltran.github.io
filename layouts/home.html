@@ -24,7 +24,7 @@
     <h2 id="publications">Recent publications</h2>
     <a href="{{ $research.RelPermalink }}">All {{ len $research.RegularPages }} papers <span aria-hidden="true">→</span></a>
   </div>
-  {{ range first 5 $research.RegularPages.ByDate.Reverse }}
+  {{ range first 5 (where $research.RegularPages.ByDate.Reverse "Params.hidefromhome" "ne" true) }}
     {{ partial "paper.html" . }}
   {{ end }}
   <small class="equal">⁎ Equal contribution</small>

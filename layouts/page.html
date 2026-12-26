@@ -3,7 +3,7 @@
   <a href="{{ .Parent.RelPermalink }}">← {{ .Parent.Title }}</a>
   <h1>{{ .Title }}</h1>
   {{ if eq .Section "research" }}
-    <p class="venue">{{ partial "venue.html" . }}</p>
+    <p class="venue">{{ .Params.venue }}</p>
     <p class="authors">{{ .Params.fullauthors | markdownify }}</p>
     {{ if strings.Contains .Params.fullauthors "⁎" }}<small class="equal">⁎ Equal contribution</small>{{ end }}
     {{ partial "links.html" . }}

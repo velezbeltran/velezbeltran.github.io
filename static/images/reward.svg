@@ -1,23 +1,24 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 154">
-<rect width="240" height="154" fill="#f8e6d6" stroke="none"/>
-<g fill="none" stroke="#9b4929" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
-<path d="M16 22 C76 -3 82 110 129 54 S184 8 222 35" stroke="#d36f40" stroke-width="1.45"/>
-<path d="M16 30 C76 5 82 114.8 129 58.8 S184 12.8 222 39.8" stroke="#d36f40" stroke-width="1.45"/>
-<path d="M16 38 C76 13 82 119.6 129 63.6 S184 17.6 222 44.6" stroke="#d36f40" stroke-width="1.45"/>
-<path d="M16 46 C76 21 82 124.4 129 68.4 S184 22.4 222 49.4" stroke="#d36f40" stroke-width="1.45"/>
-<path d="M16 54 C76 29 82 129.2 129 73.2 S184 27.2 222 54.2" stroke="#d36f40" stroke-width="1.45"/>
-<path d="M16 62 C76 37 82 134 129 78 S184 32 222 59" stroke="#d36f40" stroke-width="1.45"/>
-<path d="M16 70 C76 45 82 138.8 129 82.8 S184 36.8 222 63.8" stroke="#d36f40" stroke-width="1.45"/>
-<path d="M16 78 C76 103 82 7.6 129 87.6 S184 41.6 222 68.6" stroke="#713019" stroke-width="3"/>
-<path d="M16 86 C76 111 82 12.4 129 92.4 S184 46.4 222 73.4" stroke="#88523e" stroke-width="1.45"/>
-<path d="M16 94 C76 119 82 17.2 129 97.2 S184 51.2 222 78.2" stroke="#88523e" stroke-width="1.45"/>
-<path d="M16 102 C76 127 82 22 129 102 S184 56 222 83" stroke="#88523e" stroke-width="1.45"/>
-<path d="M16 110 C76 135 82 26.8 129 106.8 S184 60.8 222 87.8" stroke="#88523e" stroke-width="1.45"/>
-<path d="M16 118 C76 143 82 31.6 129 111.6 S184 65.6 222 92.6" stroke="#88523e" stroke-width="1.45"/>
-<path d="M16 126 C76 151 82 36.4 129 116.4 S184 70.4 222 97.4" stroke="#88523e" stroke-width="1.45"/>
-<path d="M16 134 C76 159 82 41.2 129 121.2 S184 75.2 222 102.2" stroke="#88523e" stroke-width="1.45"/>
-<g fill="#a74b2a" stroke="#f8e6d6" stroke-width="1.5">
-<circle cx="54" cy="80" r="5"/><circle cx="129" cy="87.6" r="5"/><circle cx="207" cy="61" r="5"/>
-</g>
-</g>
+  <title>Image generation with reward feedback</title>
+  <desc>A discriminator scores generated images. The score guides the next update to the generator.</desc>
+  <rect width="240" height="154" fill="#f8e6d6" stroke="none"/>
+  <g fill="none" stroke="#714839" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="38" y="24" width="68" height="56" rx="5" fill="#e6ad86"/>
+    <rect x="30" y="32" width="68" height="56" rx="5" fill="#f4cfac"/>
+    <rect x="22" y="40" width="68" height="56" rx="5" fill="#fff6e6"/>
+    <g stroke="none">
+      <circle cx="68" cy="56" r="8" fill="#cd6039"/>
+      <path d="M28 79 46 57 71 85H28Z" fill="#70a19b"/>
+      <path d="M28 80Q49 84 63 73T84 69V90H28Z" fill="#396a70"/>
+    </g>
+    <path d="M116 63H137M130 56L137 63 130 70"/>
+    <g stroke-width="10" stroke-linecap="butt">
+      <path d="M151 80A33 33 0 0 1 166 52.3" stroke="#c65d37"/>
+      <path d="M169 50.6A33 33 0 0 1 199 50.6" stroke="#e5a54e"/>
+      <path d="M202 52.3A33 33 0 0 1 217 80" stroke="#44847c"/>
+    </g>
+    <path d="M184 80 202 61" stroke-width="4"/>
+    <circle cx="184" cy="80" r="5" fill="#714839"/>
+    <path d="M184 96V109Q184 126 167 126H73Q56 126 56 109V106M49 113L56 106 63 113"/>
+  </g>
 </svg>

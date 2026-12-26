@@ -1,6 +1,7 @@
 ---
 title: "Echidna: A Bayesian Framework for Integrative Inference of Copy Number Alterations Impacting Phenotypic Plasticity"
 date: 2026-11-16
+hideFromHome: true
 venue: "Nature Methods 2026"
 topics: ["Computational biology"]
 authors: "J. L. Fan, M. Zhang, W. O’Brien, …, **N. Beltran-Velez**, et al."
