@@ -1,7 +1,6 @@
 ---
 title: "RoboJEPA: Scaling Robotic Latent World Models"
-year: 2026
-weight: 2
+date: 2026-10-07
 venue: "arXiv 2026"
 topics: ["World models"]
 authors: "A. Zholus, **N. Beltran-Velez**, J. Yuan, S. Chandar, et al."

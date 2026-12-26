@@ -1,7 +1,6 @@
 ---
 title: "Inference-time Physics Alignment of Video Generative Models with Latent World Models"
-year: 2026
-weight: 4
+date: 2026-06-05
 venue: "CVPR 2026 · Highlight"
 topics: ["World models", "Generative models"]
 authors: "J. Yuan, X. Zhang⁎, F. Friedrich⁎, **N. Beltran-Velez**⁎, et al."

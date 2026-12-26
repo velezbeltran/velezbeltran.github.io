@@ -1,10 +1,5 @@
 ---
 title: Nicolas Beltran-Velez
-selectedPapers:
-  - reward
-  - robojepa
-  - topics
-  - treeffuser
 ---
 
 I'm a PhD student in machine learning at [Columbia University](https://www.columbia.edu/), advised by [David Blei](https://www.cs.columbia.edu/~blei/).

@@ -1,7 +1,6 @@
 ---
 title: "FeaTok: Feature-Loss Tokenization for Image Generation"
-year: 2026
-weight: 3
+date: 2026-10-15
 venue: "arXiv 2026"
 topics: ["Generative models"]
 authors: "Z. Xiaofeng, S. Lavoie, **N. Beltran-Velez**, J. Yuan, et al."

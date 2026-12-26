@@ -1,7 +1,6 @@
 ---
 title: "Estimating the Hallucination Rate of Generative AI"
-year: 2024
-weight: 5
+date: 2024-12-11
 topics: ["Language models"]
 venue: "NeurIPS 2024"
 authors: "A. Jesson⁎, **N. Beltran-Velez**⁎, Q. Chu, S. Karlekar, et al."

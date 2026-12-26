@@ -1,7 +1,6 @@
 ---
 title: "Duel-Evolve: Reward-Free Test-Time Scaling via LLM Self-Preferences"
-year: 2026
-weight: 5
+date: 2026-04-26
 venue: "ICLR 2026 · RSI Workshop"
 topics: ["Language models", "Reinforcement learning"]
 authors: "S. Karlekar⁎, C. Zheng⁎, M. Saebo⁎, **N. Beltran-Velez**, et al."

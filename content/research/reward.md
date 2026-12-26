@@ -1,7 +1,6 @@
 ---
 title: "The Reward Was in Your Data All Along: Correcting Flow Matching with Discriminator-Guided RL"
-year: 2026
-weight: 1
+date: 2026-12-08
 venue: "NeurIPS 2026"
 topics: ["Generative models", "Reinforcement learning"]
 authors: "**N. Beltran-Velez**, F. Friedrich, Z. Xiaofeng, R. Askari-Hemmat, et al."

@@ -1,7 +1,6 @@
 ---
 title: "Model Directions, Not Words: Mechanistic Topic Models Using Sparse Autoencoders"
-year: 2026
-weight: 4
+date: 2026-08-01  # TACL lists the publication month only.
 topics: ["Language models"]
 venue: "TACL 2026"
 authors: "C. Zheng⁎, **N. Beltran-Velez**⁎, S. Karlekar⁎, C. Shi, et al."

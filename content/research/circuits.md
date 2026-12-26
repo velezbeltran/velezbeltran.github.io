@@ -1,7 +1,6 @@
 ---
 title: "Hypothesis Testing the Circuit Hypothesis in LLMs"
-year: 2024
-weight: 6
+date: 2024-12-11
 topics: ["Language models"]
 venue: "NeurIPS 2024"
 authors: "C. Shi⁎, **N. Beltran-Velez**⁎, A. Nazaret⁎, C. Zheng⁎, et al."

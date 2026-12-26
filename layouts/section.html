@@ -17,10 +17,10 @@
     <button type="button" hidden>Clear</button>
   </div>
   <div class="results"><span role="status">{{ len .RegularPages }} papers</span><small>⁎ Equal contribution</small></div>
-  {{ range .RegularPages.GroupByParam "year" "desc" }}
+  {{ range .RegularPages.GroupByDate "2006" "desc" }}
     <section class="year">
       <h2>{{ .Key }}</h2>
-      {{ range .Pages }}{{ partial "paper.html" . }}{{ end }}
+      {{ range .Pages.ByDate.Reverse }}{{ partial "paper.html" . }}{{ end }}
     </section>
   {{ end }}
   <script src="/papers.js" defer></script>

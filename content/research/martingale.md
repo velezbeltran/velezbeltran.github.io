@@ -1,7 +1,6 @@
 ---
 title: "Can Generative AI Solve Your In-Context Learning Problem? A Martingale Perspective"
-year: 2025
-weight: 7
+date: 2025-04-24
 venue: "ICLR 2025"
 topics: ["Language models"]
 authors: "A. Jesson, **N. Beltran-Velez**, D. Blei"

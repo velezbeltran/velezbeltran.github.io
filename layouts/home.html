@@ -21,15 +21,11 @@
 {{ $research := site.GetPage "/research" }}
 <section class="publications" aria-labelledby="publications">
   <div class="section-head">
-    <h2 id="publications">Selected publications</h2>
+    <h2 id="publications">Recent publications</h2>
     <a href="{{ $research.RelPermalink }}">All {{ len $research.RegularPages }} papers <span aria-hidden="true">→</span></a>
   </div>
-  {{ range .Params.selectedPapers }}
-    {{ with $research.GetPage . }}
-      {{ partial "paper.html" . }}
-    {{ else }}
-      {{ errorf "Unknown paper in content/_index.md: %s" . }}
-    {{ end }}
+  {{ range first 5 $research.RegularPages.ByDate.Reverse }}
+    {{ partial "paper.html" . }}
   {{ end }}
   <small class="equal">⁎ Equal contribution</small>
 </section>

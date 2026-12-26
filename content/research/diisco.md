@@ -1,7 +1,6 @@
 ---
 title: "DIISCO: A Bayesian Framework for Inferring Dynamic Intercellular Interactions from Time-Series Single-Cell Data"
-year: 2024
-weight: 8
+date: 2024-04-29
 venue: "RECOMB 2024"
 topics: ["Computational biology"]
 authors: "C. Park, S. Mani, **N. Beltran-Velez**, K. Maurer, et al."

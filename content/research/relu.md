@@ -1,7 +1,6 @@
 ---
 title: "ReLU to the Rescue: Improve Your On-Policy Actor-Critic with Positive Advantages"
-year: 2023
-weight: 9
+date: 2023-06-02
 venue: "arXiv 2023"
 topics: ["Reinforcement learning"]
 authors: "A. Jesson, C. Lu, G. Gupta, **N. Beltran-Velez**, et al."
