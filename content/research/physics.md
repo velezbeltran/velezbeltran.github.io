@@ -7,6 +7,7 @@ authors: "J. Yuan, X. Zhang⁎, F. Friedrich⁎, **N. Beltran-Velez**⁎, et al.
 fullauthors: "Jianhao Yuan, Xiaofeng Zhang⁎, Felix Friedrich⁎, **Nicolas Beltran-Velez**⁎, Melissa Hall, Reyhane Askari-Hemmat, Xiaochuang Han, Nicolas Ballas, Michal Drozdzal, Adriana Romero-Soriano"
 figure: physics
 paper: https://arxiv.org/abs/2601.10553
+xpost: https://x.com/DYDYYDYYYD/status/2061871945222685085
 code: https://github.com/facebookresearch/WMReward
 ---
 

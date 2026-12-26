@@ -74,6 +74,8 @@ nav [aria-current] { color: var(--rust); border-color: currentColor }
 .authors strong { font-weight: 600; color: var(--body) }
 .links { margin-top: 9px; gap: 20px }
 .links svg { width: 16px }
+.links .x-post { min-width: 28px; min-height: 28px; justify-content: center; margin: -2px -6px }
+.links .x-post:hover { color: var(--ink) }
 .post { align-items: baseline }
 time { font-variant-numeric: tabular-nums }
 .post p { margin-top: 3px }

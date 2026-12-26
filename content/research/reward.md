@@ -7,6 +7,7 @@ authors: "**N. Beltran-Velez**, F. Friedrich, Z. Xiaofeng, R. Askari-Hemmat, et 
 fullauthors: "**Nicolas Beltran-Velez**, Felix Friedrich, Zhang Xiaofeng, Reyhane Askari-Hemmat, Xiaochuang Han, Adriana Romero-Soriano, Michal Drozdzal"
 figure: reward
 paper: https://arxiv.org/abs/2606.19162
+xpost: https://x.com/nicolasvelezb/status/2135411908710703443
 ---
 
 Even after training on real images, a generator can produce distorted shapes or unrealistic textures. Can we correct those mistakes without asking people to rank additional samples?

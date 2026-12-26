@@ -7,6 +7,7 @@ authors: "A. Jesson, **N. Beltran-Velez**, D. Blei"
 fullauthors: "Andrew Jesson, **Nicolas Beltran-Velez**, David Blei"
 figure: martingale
 paper: https://proceedings.iclr.cc/paper_files/paper/2025/hash/d90268f01ef06a55630b0588227adf4f-Abstract-Conference.html
+xpost: https://x.com/anndvision/status/1866890525825175656
 ---
 
 Suppose we can ask a model for predictions given examples, but cannot inspect its internal assumptions. Can we still check whether those assumptions are compatible with the task?

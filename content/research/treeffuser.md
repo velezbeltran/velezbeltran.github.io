@@ -7,6 +7,7 @@ authors: "**N. Beltran-Velez**⁎, A. Grande⁎, A. Nazaret⁎, A. Kucukelbir, D
 fullauthors: "**Nicolas Beltran-Velez**⁎, Alessandro Antonio Grande⁎, Achille Nazaret⁎, Alp Kucukelbir, David Blei"
 figure: treeffuser
 paper: https://proceedings.neurips.cc/paper_files/paper/2024/hash/d64a008c2fa8392afaa7d7036a017042-Abstract-Conference.html
+xpost: https://x.com/StatMLPapers/status/1801104403480432879
 code: https://github.com/blei-lab/treeffuser
 ---
 

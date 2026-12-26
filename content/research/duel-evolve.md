@@ -7,6 +7,7 @@ authors: "S. Karlekar⁎, C. Zheng⁎, M. Saebo⁎, **N. Beltran-Velez**, et al.
 fullauthors: "Sweta Karlekar⁎, Carolina Zheng⁎, Magnus Saebo⁎, **Nicolas Beltran-Velez**, Shuyang Yu, John Bowlan, Michal Kucer, David Blei"
 figure: duel-evolve
 paper: https://arxiv.org/abs/2602.21585
+xpost: https://x.com/StatMLPapers/status/2027248309027369420
 ---
 
 It can be easier to choose the better of two answers than to give each one a meaningful numerical score. Duel-Evolve uses this distinction to guide search at test time.

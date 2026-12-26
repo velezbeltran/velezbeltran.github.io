@@ -7,6 +7,7 @@ authors: "A. Jesson⁎, **N. Beltran-Velez**⁎, Q. Chu, S. Karlekar, et al."
 fullauthors: "Andrew Jesson⁎, **Nicolas Beltran-Velez**⁎, Quentin Chu, Sweta Karlekar, Jannik Kossen, Yarin Gal, John P. Cunningham, David Blei"
 figure: hallucinations
 paper: https://proceedings.neurips.cc/paper_files/paper/2024/hash/3791f5fc0e8e43730466afd2bcdb7493-Abstract-Conference.html
+xpost: https://x.com/anndvision/status/1867272746176328006
 code: https://github.com/blei-lab/phr
 ---
 

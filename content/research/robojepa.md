@@ -9,6 +9,7 @@ authors: "A. Zholus, **N. Beltran-Velez**, J. Yuan, S. Chandar, et al."
 fullauthors: "Artem Zholus, **Nicolas Beltran-Velez**, Jianhao Yuan, Sarath Chandar, Tushar Nagarajan, Daniel Severo, Koustuv Sinha, Michal Drozdzal, Adriana Romero Soriano, Jeannette Bohg, Nicolas Ballas, Mahmoud Assran"
 figure: robojepa
 paper: https://arxiv.org/abs/2610.10515
+xpost: https://x.com/artemZholus/status/2108983104178213096
 code: https://github.com/facebookresearch/robo_jepa
 ---
 

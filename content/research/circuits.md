@@ -7,6 +7,7 @@ authors: "C. Shi⁎, **N. Beltran-Velez**⁎, A. Nazaret⁎, C. Zheng⁎, et al.
 fullauthors: "Claudia Shi⁎, **Nicolas Beltran-Velez**⁎, Achille Nazaret⁎, Carolina Zheng⁎, Adrià Garriga-Alonso, Andrew Jesson, Maggie Makar, David M. Blei"
 figure: circuits
 paper: https://proceedings.neurips.cc/paper_files/paper/2024/hash/abccb8a90b30d45b948360ba41f5a20f-Abstract.html
+xpost: https://x.com/causalclaudia/status/1866548719073759728
 code: https://github.com/blei-lab/circuitry
 ---
 

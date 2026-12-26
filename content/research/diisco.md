@@ -7,6 +7,7 @@ authors: "C. Park, S. Mani, **N. Beltran-Velez**, K. Maurer, et al."
 fullauthors: "Cameron Park, Shouvik Mani, **Nicolas Beltran-Velez**, Katie Maurer, Satyen Gohil, Shuqiang Li, Teddy Huang, David Knowles, Catherine Wu, Elham Azizi"
 figure: diisco
 paper: https://doi.org/10.1007/978-1-0716-3989-4_38
+xpost: https://x.com/biorxivpreprint/status/1725345758939869272
 code: https://github.com/azizilab/DIISCO_public
 ---
 

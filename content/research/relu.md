@@ -7,6 +7,7 @@ authors: "A. Jesson, C. Lu, G. Gupta, **N. Beltran-Velez**, et al."
 fullauthors: "Andrew Jesson, Chris Lu, Gunshi Gupta, **Nicolas Beltran-Velez**, Angelos Filos, Jakob Nicolaus Foerster, Yarin Gal"
 figure: relu
 paper: https://proceedings.mlr.press/v235/jesson24a.html
+xpost: https://x.com/anndvision/status/1665648549483143169
 code: https://github.com/anndvision/vsop
 ---
 

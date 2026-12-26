@@ -8,6 +8,7 @@ authors: "J. L. Fan, M. Zhang, W. O’Brien, …, **N. Beltran-Velez**, et al."
 fullauthors: "Joy Linyue Fan, Mingxuan Zhang, William O’Brien, Joshua D. Myers, Sharanya Chatterjee, Kevin Hoffer-Hawlik, **Nicolas Beltran-Velez**, Alexander Preau, Isha Arora, Johannes C. Melms, Jana Biermann, Edridge D’Souza, Somnath Tagore, Timothy Olsen, Siran Li, Peter A. Sims, Benjamin Izar, Elham Azizi"
 figure: echidna
 paper: https://doi.org/10.1038/s41592-026-03279-4
+xpost: https://x.com/joy_lfan/status/1869405566155870499
 code: https://github.com/azizilab/echidna
 ---
 

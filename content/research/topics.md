@@ -7,6 +7,7 @@ authors: "C. Zheng⁎, **N. Beltran-Velez**⁎, S. Karlekar⁎, C. Shi, et al."
 fullauthors: "Carolina Zheng⁎, **Nicolas Beltran-Velez**⁎, Sweta Karlekar⁎, Claudia Shi, Achille Nazaret, Asif Mallik, Amir Feder, David M. Blei"
 figure: topics
 paper: https://aclanthology.org/2026.tacl-1.99/
+xpost: https://x.com/blei_lab/status/2102568239288983890
 code: https://github.com/blei-lab/mechanistic-topic-models
 ---
 
