@@ -4,3 +4,6 @@
 .hugo_build.lock
 .DS_Store
 /generated_images/
+/artwork/*.svg
+/artwork/*.png
+/artwork/*.zip

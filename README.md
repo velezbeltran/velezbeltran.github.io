@@ -17,6 +17,15 @@ Run `hugo server -D` and open [localhost:1313](http://localhost:1313/). The prev
 - Put a standalone demo in `static/demos/name/index.html` and embed it with `{{< demo "name" "Accessible title" "360" >}}`. The last argument is the frame height in pixels. See the clocks example.
 - Copy a file in `content/research/` for a new paper. Research lists all papers by date, grouped by year. Add `topics` as a list for filtering. The search includes full author names, titles, venues and topics. A figure named `example` uses `static/images/example.svg`. Omit the figure or code field if unavailable.
 
+## Artwork
+
+The homepage uses a static SVG. Link previews use the matching PNG. Both are checked in so Hugo builds without Node or ImageMagick.
+
+- Edit the palette, glasses or paths in `artwork/portrait.mjs`. Run `node artwork/portrait.mjs --site --png` to refresh both website files.
+- Run `node artwork/columbia.mjs --png` for a 1500 × 500 banner of Low Plaza. Add `--quiet` to omit the students.
+
+Each script works independently with Node 18 or newer. Without flags, each writes an SVG next to the script. The optional `--png` flag requires ImageMagick 7.
+
 ## Publish
 
 Before merging this redesign into main, set **Settings → Pages → Build and deployment → Source** to **GitHub Actions**. The old site stored its generated output in `docs/`. The workflow now builds from the source files on every push to main and deploys the contents of `public/`. Pull requests build without deploying. Keep unpublished or sensitive material outside this public repository, including drafts.
