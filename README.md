@@ -8,11 +8,11 @@ Run `hugo server -D` and open [localhost:1313](http://localhost:1313/). The prev
 
 ## Make a change
 
-- Edit the bio in `content/_index.md`, social links in `hugo.toml`, and academic background in `content/cv.md`. The CV includes publications automatically. Use **Print / Save PDF** on the CV page for a PDF copy.
+- Edit the bio in `content/_index.md` and social links in `hugo.toml`.
 - Create an article with `hugo new content posts/my-article.md`. Add a short description and set `draft: false` when ready. The blog list, home page and RSS feed update automatically. The two original notes use custom URLs to preserve old links.
 - Write math as `$x^2$` or as a display between lines containing `$$`. Hugo renders LaTeX to MathML at build time with KaTeX.
 - Put a standalone demo in `static/demos/name/index.html` and embed it with `{{< demo "name" "Accessible title" "360" >}}`. The last argument is the frame height in pixels. See the clocks example.
-- Copy a file in `content/research/` for a new paper. Every paper appears on the homepage, Research page and CV. Use `selected: true` for a homepage highlight and `weight` for ordering. Add `topics` as a list for filtering. The search includes full author names, titles, venues and descriptions. A figure named `example` uses `static/images/example.svg`. Omit the figure or code field if unavailable.
+- Copy a file in `content/research/` for a new paper. The homepage and Research page show the same papers, newest year first. Set `year` and use `weight` to order papers within each year. The Research page also shows the description. Add `topics` as a list for filtering. The search includes full author names, titles, venues and descriptions. A figure named `example` uses `static/images/example.svg`. Omit the figure or code field if unavailable.
 
 ## Publish
 

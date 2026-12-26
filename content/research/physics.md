@@ -9,7 +9,6 @@ fullauthors: "Jianhao Yuan, Xiaofeng Zhang⁎, Felix Friedrich⁎, **Nicolas Bel
 figure: physics
 paper: https://arxiv.org/abs/2601.10553
 code: https://github.com/facebookresearch/WMReward
-selected: false
 description: "Can a world model help a video generator obey the laws of physics?"
 ---
 

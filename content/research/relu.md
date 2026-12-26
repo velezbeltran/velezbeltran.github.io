@@ -9,7 +9,6 @@ fullauthors: "Andrew Jesson, Chris Lu, Gunshi Gupta, **Nicolas Beltran-Velez**, 
 figure: relu
 paper: https://arxiv.org/abs/2306.01460
 code: https://github.com/anndvision/vsop
-selected: false
 description: "What happens if an agent learns only from positive advantages?"
 ---
 

@@ -9,7 +9,6 @@ fullauthors: "Andrew Jesson⁎, **Nicolas Beltran-Velez**⁎, Quentin Chu, Sweta
 figure: hallucinations
 paper: https://proceedings.neurips.cc/paper_files/paper/2024/hash/3791f5fc0e8e43730466afd2bcdb7493-Abstract-Conference.html
 code: https://github.com/blei-lab/phr
-selected: false
 description: How likely is a generative model to hallucinate on a particular prompt?
 ---
 

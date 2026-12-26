@@ -9,7 +9,6 @@ fullauthors: "Carolina Zheng⁎, **Nicolas Beltran-Velez**⁎, Sweta Karlekar⁎
 figure: topics
 paper: https://aclanthology.org/2026.tacl-1.99/
 code: https://github.com/blei-lab/mechanistic-topic-models
-selected: false
 description: Can features inside a language model reveal the themes of a document?
 ---
 

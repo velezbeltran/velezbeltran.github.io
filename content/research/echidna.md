@@ -9,7 +9,6 @@ fullauthors: "Joy Linyue Fan, Mingxuan Zhang, William O’Brien, Joshua D. Myers
 figure: echidna
 paper: https://doi.org/10.1038/s41592-026-03279-4
 code: https://github.com/azizilab/echidna
-selected: false
 description: "How do changes in DNA copy number relate to differences in cell behavior?"
 ---
 

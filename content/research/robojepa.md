@@ -9,7 +9,6 @@ fullauthors: "Artem Zholus, **Nicolas Beltran-Velez**, Jianhao Yuan, Sarath Chan
 figure: robojepa
 paper: https://arxiv.org/abs/2610.10515
 code: https://github.com/facebookresearch/robo_jepa
-selected: true
 description: "Can we predict how well a robot will plan before testing it on hardware?"
 ---
 

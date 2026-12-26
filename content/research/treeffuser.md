@@ -9,7 +9,6 @@ fullauthors: "**Nicolas Beltran-Velez**⁎, Alessandro Antonio Grande⁎, Achill
 figure: treeffuser
 paper: https://proceedings.neurips.cc/paper_files/paper/2024/hash/d64a008c2fa8392afaa7d7036a017042-Abstract-Conference.html
 code: https://github.com/blei-lab/treeffuser
-selected: true
 description: How can we predict a full distribution from tabular data?
 ---
 

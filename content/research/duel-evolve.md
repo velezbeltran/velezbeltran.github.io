@@ -8,7 +8,6 @@ authors: "S. Karlekar⁎, C. Zheng⁎, M. Saebo⁎, **N. Beltran-Velez**, et al.
 fullauthors: "Sweta Karlekar⁎, Carolina Zheng⁎, Magnus Saebo⁎, **Nicolas Beltran-Velez**, Shuyang Yu, John Bowlan, Michal Kucer, David Blei"
 figure: duel-evolve
 paper: https://arxiv.org/abs/2602.21585
-selected: false
 description: "Can a language model improve its answers by comparing pairs of candidates?"
 ---
 

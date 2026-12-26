@@ -8,7 +8,6 @@ authors: "A. Jesson, **N. Beltran-Velez**, D. Blei"
 fullauthors: "Andrew Jesson, **Nicolas Beltran-Velez**, David Blei"
 figure: martingale
 paper: https://proceedings.iclr.cc/paper_files/paper/2025/hash/d90268f01ef06a55630b0588227adf4f-Abstract-Conference.html
-selected: false
 description: "How can we check whether a model is suited to a particular prediction task?"
 ---
 

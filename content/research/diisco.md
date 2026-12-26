@@ -9,7 +9,6 @@ fullauthors: "Cameron Park, Shouvik Mani, **Nicolas Beltran-Velez**, Katie Maure
 figure: diisco
 paper: https://doi.org/10.1007/978-1-0716-3989-4_38
 code: https://github.com/azizilab/DIISCO_public
-selected: false
 description: "How do relationships between cell populations change over time?"
 ---
 

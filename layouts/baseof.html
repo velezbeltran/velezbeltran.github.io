@@ -10,7 +10,6 @@
   <meta property="og:title" content="{{ $title }}">
   <meta property="og:description" content="{{ .Description | default site.Params.description }}">
   <meta property="og:image" content="{{ "images/profile_picture_high_res.png" | absURL }}">
-  <link rel="icon" href="/mark.svg" type="image/svg+xml">
   <link rel="alternate" type="application/rss+xml" href="/posts/index.xml" title="Blog">
   <script>
     try { document.documentElement.dataset.theme = localStorage.getItem("theme") || "" } catch {}
@@ -20,9 +19,9 @@
 <body>
   <a href="#main" class="skip">Skip to content</a>
   <header class="wrap">
-    <a class="brand" href="/" aria-label="{{ site.Title }} homepage"><img src="/mark.svg" width="42" height="42" alt="">NBV</a>
+    <a class="brand" href="/" aria-label="{{ site.Title }} homepage">NBV</a>
     <nav aria-label="Main">
-      {{ range slice site.Home (site.GetPage "/research") (site.GetPage "/posts") (site.GetPage "/cv") }}
+      {{ range slice site.Home (site.GetPage "/research") (site.GetPage "/posts") }}
         <a href="{{ .RelPermalink }}" {{ if eq . $ }}aria-current="page"{{ else if .IsAncestor $ | and (not .IsHome) }}aria-current="true"{{ end }}>{{ if .IsHome }}Home{{ else }}{{ .Title }}{{ end }}</a>
       {{ end }}
       <button id="theme" hidden aria-label="Toggle dark mode">{{ partial "icon.html" "moon" }}{{ partial "icon.html" "sun" }}</button>

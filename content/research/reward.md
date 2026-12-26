@@ -8,7 +8,6 @@ authors: "**N. Beltran-Velez**, F. Friedrich, Z. Xiaofeng, R. Askari-Hemmat, et 
 fullauthors: "**Nicolas Beltran-Velez**, Felix Friedrich, Zhang Xiaofeng, Reyhane Askari-Hemmat, Xiaochuang Han, Adriana Romero-Soriano, Michal Drozdzal"
 figure: reward
 paper: https://arxiv.org/abs/2606.19162
-selected: true
 description: "Can the training data itself tell an image generator what to improve?"
 ---
 

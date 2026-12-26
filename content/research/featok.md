@@ -8,7 +8,6 @@ authors: "Z. Xiaofeng, S. Lavoie, **N. Beltran-Velez**, J. Yuan, et al."
 fullauthors: "Zhang Xiaofeng, Samuel Lavoie, **Nicolas Beltran-Velez**, Jianhao Yuan, Felix Friedrich, Jakob Verbeek, Aaron Courville, Michal Drozdzal, Adriana Romero-Soriano"
 figure: featok
 paper: https://arxiv.org/abs/2610.22060
-selected: false
 description: "What makes a good visual vocabulary for an image generator?"
 ---
 
