@@ -22,7 +22,7 @@ Run `hugo server -D` and open [localhost:1313](http://localhost:1313/). The prev
 The homepage uses a static SVG. Link previews use the matching PNG. Both are checked in so Hugo builds without Node or ImageMagick.
 
 - Edit the palette, glasses or paths in `artwork/portrait.mjs`. Run `node artwork/portrait.mjs --site --png` to refresh both website files.
-- Run `node artwork/columbia.mjs --png` for a 1500 × 500 banner of Low Plaza. Add `--quiet` to omit the students.
+- Run `node artwork/columbia-minimal.mjs --png` for the simplified 1500 × 500 Low Plaza banner. The more detailed version is available with `node artwork/columbia.mjs --png`. Add `--quiet` to that version to omit the students.
 
 Each script works independently with Node 18 or newer. Without flags, each writes an SVG next to the script. The optional `--png` flag requires ImageMagick 7.
 
