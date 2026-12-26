@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {{ $title := cond .IsHome site.Title (printf "%s · %s" .Title site.Title) }}
+  <title>{{ $title }}</title>
+  <meta name="description" content="{{ .Description | default site.Params.description }}">
+  <link rel="canonical" href="{{ .Permalink }}">
+  <meta property="og:title" content="{{ $title }}">
+  <meta property="og:description" content="{{ .Description | default site.Params.description }}">
+  <meta property="og:image" content="{{ "images/profile_picture_high_res.png" | absURL }}">
+  <link rel="icon" href="/mark.svg" type="image/svg+xml">
+  <link rel="alternate" type="application/rss+xml" href="/posts/index.xml" title="Blog">
+  <script>
+    try { document.documentElement.dataset.theme = localStorage.getItem("theme") || "" } catch {}
+  </script>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="wrap">
+    <a class="brand" href="/" aria-label="{{ site.Title }} homepage"><img src="/mark.svg" width="42" height="42" alt="">NBV</a>
+    <nav aria-label="Main">
+      {{ range slice site.Home (site.GetPage "/research") (site.GetPage "/posts") (site.GetPage "/cv") }}
+        <a href="{{ .RelPermalink }}" {{ if eq . $ }}aria-current="page"{{ else if .IsAncestor $ | and (not .IsHome) }}aria-current="true"{{ end }}>{{ if .IsHome }}Home{{ else }}{{ .Title }}{{ end }}</a>
+      {{ end }}
+      <button id="theme" hidden aria-label="Toggle dark mode">{{ partial "icon.html" "moon" }}{{ partial "icon.html" "sun" }}</button>
+    </nav>
+  </header>
+  <main id="main" class="wrap">{{ block "main" . }}{{ end }}</main>
+  <footer class="wrap"><span>© {{ now.Year }} {{ site.Title }}</span><a href="/posts/index.xml">{{ partial "icon.html" "rss" }} RSS</a></footer>
+  <script>
+    const root = document.documentElement, button = document.querySelector("#theme");
+    button.hidden = false;
+    button.onclick = () => {
+      root.dataset.theme = getComputedStyle(root).colorScheme === "dark" ? "light" : "dark";
+      try { localStorage.setItem("theme", root.dataset.theme) } catch {}
+    };
+  </script>
+</body>
+</html>

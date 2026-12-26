@@ -1,0 +1,4 @@
+<div class="links">
+  <a href="{{ .Params.paper }}">{{ partial "icon.html" "paper" }} Paper</a>
+  {{ with .Params.code }}<a href="{{ . }}">{{ partial "icon.html" "code" }} Code</a>{{ end }}
+</div>

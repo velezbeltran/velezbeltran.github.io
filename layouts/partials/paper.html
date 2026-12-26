@@ -1,0 +1,9 @@
+<article class="paper">
+  {{ with .Params.figure }}<img src="/images/{{ . }}.svg" width="180" height="118" alt="">{{ end }}
+  <div>
+    <div class="venue">{{ .Params.venue }}</div>
+    <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+    <div class="authors">{{ .Params.authors | markdownify }}</div>
+    {{ partial "links.html" . }}
+  </div>
+</article>

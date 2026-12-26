@@ -1,0 +1,15 @@
+{{ define "main" }}
+<article class="reading cv">
+  <button onclick="window.print()" class="print">Print / Save PDF</button>
+  <h1>{{ site.Title }}</h1>
+  {{ partial "contact.html" . }}
+  <div class="prose">
+    {{ .Content }}
+    <h2>Selected publications</h2>
+    {{ range (site.GetPage "/research").RegularPages.ByParam "year" | collections.Reverse }}
+    <p><a href="{{ .Params.paper }}">{{ .Title }}</a><br>{{ .Params.fullauthors | markdownify }}. <em>{{ .Params.venue }}</em>.</p>
+    {{ end }}
+    <small class="equal">⁎ Equal contribution</small>
+  </div>
+</article>
+{{ end }}

@@ -1,7 +1,5 @@
 ---
-title: "Posts"
-date: 2025-02-22
-draft: false
+title: Blog
+aliases: [/self-study/, /self-study/markov-chains/, /blog/]
+description: Notes on probability and machine learning, including solutions to exercises from J. R. Norris’s Markov Chains.
 ---
-
-I'll add some cool stuff here!

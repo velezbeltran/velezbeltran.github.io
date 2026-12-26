@@ -1,0 +1,15 @@
+{{ define "main" }}
+<article class="reading">
+  <a href="{{ .Parent.RelPermalink }}">← {{ .Parent.Title }}</a>
+  <h1>{{ .Title }}</h1>
+  {{ if eq .Section "research" }}
+    <p class="venue">{{ .Params.venue }}</p>
+    <p class="authors">{{ .Params.fullauthors | markdownify }}</p>
+    {{ if strings.Contains .Params.fullauthors "⁎" }}<small class="equal">⁎ Equal contribution</small>{{ end }}
+    {{ partial "links.html" . }}
+  {{ else }}
+    <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "January 2, 2006" }}</time>
+  {{ end }}
+  <div class="prose">{{ .Content }}</div>
+</article>
+{{ end }}

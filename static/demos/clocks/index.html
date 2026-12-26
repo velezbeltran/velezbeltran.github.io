@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Two exponential clocks</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:light dark}
+body{margin:0;color:light-dark(#332e28,#f1e9dc);font:15px/1.4 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+label,.row{display:flex;align-items:center;justify-content:space-between;gap:10px}
+label{font-weight:500;margin-bottom:16px}
+input{flex:1;min-width:40px;width:100%;accent-color:#b45631}
+#b{accent-color:#347971}
+output{width:34px;text-align:right}
+#bar{display:flex;height:14px;margin:8px 0 20px;border-radius:5px;overflow:hidden;background:#347971}
+#share{background:#c36035}
+i{width:10px;height:10px;display:inline-block;border-radius:50%;margin-right:5px;background:#c36035}
+.t{background:#347971}
+small{font-size:14px}
+button{font:inherit;font-weight:500;padding:7px 13px;border-radius:7px;border:1px solid currentColor;color:inherit;cursor:pointer;background:transparent}
+#track{margin:18px 0}
+#track div{height:3px;background:light-dark(#d6cec4,#776e62);margin-top:20px}
+#track i{display:block;position:relative;top:-5px;width:13px;height:13px;margin:0}
+#result{font-size:14px;text-align:right}
+@media(max-width:345px){body,#result,small{font-size:13px}button{padding:7px}}
+</style>
+<label>Rate α <input id="a" type="range" min=".1" max="5" step=".1" value="2"><output for="a"></output></label>
+<label>Rate β <input id="b" type="range" min=".1" max="5" step=".1" value="1"><output for="b"></output></label>
+<div class="row"><span><i></i>S wins <b id="s"></b></span><span><i class="t"></i>T wins <b id="t"></b></span></div>
+<div id="bar"><div id="share"></div></div>
+<div class="row"><small>Mean time to first ring</small><b id="mean"></b></div>
+<div id="track"><div><i></i></div><div><i class="t"></i></div></div>
+<div class="row"><button id="run">Run race</button><span id="result" aria-live="polite"></span></div>
+<script>
+const get = id => document.getElementById(id);
+const dots = document.querySelectorAll('#track i');
+let timer;
+function reset(){
+  clearTimeout(timer);
+  for(const dot of dots){dot.style.transition='none';dot.style.left='0'}
+  get('result').textContent='';
+}
+function update(){
+  reset();
+  const a = +get('a').value, b = +get('b').value;
+  for(const slider of document.querySelectorAll('input')) slider.nextElementSibling.value=(+slider.value).toFixed(1);
+  const percent = 100*a/(a+b);
+  get('share').style.width=percent+'%';
+  get('s').textContent=percent.toFixed(1)+'%';
+  get('t').textContent=(100-percent).toFixed(1)+'%';
+  get('mean').textContent=(1/(a+b)).toFixed(3);
+}
+get('a').oninput=get('b').oninput=update;
+get('run').onclick=()=>{
+  reset();
+  const times=['a','b'].map(id=>-Math.log(Math.max(Number.MIN_VALUE, Math.random()))/Number(get(id).value));
+  const first=Math.min(...times);
+  const duration=matchMedia('(prefers-reduced-motion: reduce)').matches?0:900;
+  dots.forEach((dot,i)=>{
+    dot.getBoundingClientRect();
+    dot.style.transition='left '+duration+'ms linear';
+    dot.style.left=(dot.parentElement.clientWidth-13)*first/times[i]+'px';
+  });
+  timer=setTimeout(()=>get('result').textContent=(times[0]<times[1]?'S':'T')+' at t = '+first.toFixed(3),duration);
+};
+update();
+</script>
+</html>

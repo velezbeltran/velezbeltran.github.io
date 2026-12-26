@@ -1,76 +1,20 @@
-baseURL = 'https://example.org/'
-languageCode = 'en-us'
-#title = 'Nicolas Beltran-Velez"
-theme = 'typo'
-publishDir ="docs"
-
-# Google analytics code
-googleAnalytics = "G-xxxxxxxxx"
-
-[taxonomies]
-tag = 'tags'
+baseURL = "https://velezbeltran.github.io/"
+languageCode = "en-us"
+title = "Nicolas Beltran-Velez"
+disableKinds = ["taxonomy", "term"]
+enableRobotsTXT = true
 
 [params]
-# Meta description
-description = "Nicolas Betran-Velez's notes and blog"
+description = "Nicolas Beltran-Velez, PhD student in machine learning at Columbia University. Research and notes on generative models, interpretability and probability."
+email = "nb2838@columbia.edu"
+github = "https://github.com/velezbeltran"
+scholar = "https://scholar.google.com/citations?user=xK82eDcAAAAJ"
+linkedin = "https://www.linkedin.com/in/nicolas-beltran-velez-1950141a9/"
 
-# Appearance settings
-theme = 'auto'
-colorPalette = 'default'
-hideHeader = false
-
-# Collection to display on home
-#homeCollectionTitle = 'Posts'
-#homeCollection = 'posts'
-
-# Lists parameters
-paginationSize = 100
-listSummaries = false
-listDateFormat = '2 Jan 2006'
-
-# Breadcrumbs
-breadcrumbs = false
-
-# Social icons
-[[params.social]]
-name = "linkedin"
-url = "https://www.linkedin.com/in/nicolas-beltran-velez-1950141a9/"
-
-[[params.social]]
-name = "github"
-url = "https://github.com/velezbeltran"
-
-# Main menu pages
-[[params.menu]]
-name = "home"
-url = "/"
-
-[[params.menu]]
-name = "posts"
-url = "/posts"
-
-[[params.menu]]
-name = "self-study"
-url = "/self-study"
-
-# Syntax highlight on code blocks
-[markup]
-defaultMarkdownHandler = "goldmark"
 [markup.highlight]
-style = 'algol'
-
-[markup.goldmark]
-[markup.goldmark.renderer]
-    unsafe = true
-
-
-# Giscus comments
-[params.giscus]
-enable = false
-repo = "user/repo"
-repoid = "repoId"
-category = "General"
-categoryid = "categoryId"
-mapping = "pathname"
-theme = "preferred_color_scheme"
-
+style = "github-dark"
+[markup.goldmark.extensions.passthrough]
+enable = true
+[markup.goldmark.extensions.passthrough.delimiters]
+block = [['$$','$$']]
+inline = [['$','$']]

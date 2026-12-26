@@ -1,0 +1,2 @@
+{{ $name := .Get 0 }}
+<iframe class="demo" src="/demos/{{ $name }}/index.html" title="{{ .Get 1 | default .Page.Title }}" height="{{ .Get 2 | default "360" }}" loading="lazy"></iframe>

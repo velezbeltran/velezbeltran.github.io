@@ -1,0 +1,9 @@
+{{ define "main" }}
+<div class="section-head"><h1>{{ .Title }}</h1>{{ if eq .Section "posts" }}<a href="/posts/index.xml">{{ partial "icon.html" "rss" }} Subscribe</a>{{ end }}</div>
+{{ if eq .Section "research" }}
+  {{ range .RegularPages.ByParam "year" | collections.Reverse }}{{ partial "paper.html" . }}{{ end }}
+  <small class="equal">⁎ Equal contribution</small>
+{{ else }}
+  {{ range .RegularPages.ByDate.Reverse }}{{ partial "post.html" . }}{{ end }}
+{{ end }}
+{{ end }}
