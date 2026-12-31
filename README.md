@@ -27,9 +27,9 @@ Keep the order stable. Edit wording in place and use Markdown or inline math in 
 
 ## Artwork
 
-The homepage uses a static SVG. Link previews use the matching PNG. Both are checked in so Hugo builds without Node or ImageMagick.
+Replace `assets/images/portrait.jpg` with a square photo at least 672 pixels wide to update the homepage and link previews. Hugo generates two smaller sizes for the homepage and uses the full image for link previews.
 
-- Edit the palette, glasses or paths in `artwork/portrait.mjs`. Run `node artwork/portrait.mjs --site --png` to refresh both website files.
+- The original illustration is still available. Run `node artwork/portrait.mjs --png` to export it in `artwork/` without changing the photo.
 - Run `node artwork/columbia-minimal.mjs --png` for the simplified 1500 × 500 Low Plaza banner. The more detailed version is available with `node artwork/columbia.mjs --png`. Add `--quiet` to that version to omit the students.
 
 - Run `node artwork/columbia-diffusion.mjs --png` to make two 1500 × 500 banners. One shows Low Plaza emerging from noise across a single scene. The other shows four stages of denoising a point cloud. Both reuse the palette and geometry in `artwork/columbia-minimal.mjs`.

@@ -1,7 +1,7 @@
 // Run with Node 18+. No font, image file or runtime library is required.
 // node portrait.mjs             -> portrait.svg beside the script
 // node portrait.mjs --png       -> also render portrait.png with ImageMagick 7
-// node portrait.mjs --site --png updates the website and its social preview
+// node portrait.mjs --site --png refreshes the legacy illustration files only
 import { writeFileSync } from 'node:fs';
 import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';

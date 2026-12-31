@@ -5,7 +5,13 @@
     {{ .Content }}
     {{ partial "contact.html" . }}
   </div>
-  <img class="portrait" src="/images/portrait.svg" alt="Illustration of Nicolas Beltran-Velez wearing glasses" width="1080" height="1037">
+  {{ $photo := resources.Get "images/portrait.jpg" }}
+  {{ $small := $photo.Resize "384x q88" }}
+  {{ $large := $photo.Resize "672x q88" }}
+  <img class="portrait" src="{{ $large.RelPermalink }}"
+       srcset="{{ $small.RelPermalink }} 384w, {{ $large.RelPermalink }} 672w"
+       sizes="(max-width: 620px) 126px, min(26vw, 225px)"
+       alt="{{ .Title }}" width="{{ $large.Width }}" height="{{ $large.Height }}">
 </section>
 {{ with site.GetPage "/posts" }}
   {{ if .RegularPages }}

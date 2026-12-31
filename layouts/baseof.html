@@ -14,7 +14,9 @@
   <link rel="canonical" href="{{ .Permalink }}">
   <meta property="og:title" content="{{ $title }}">
   <meta property="og:description" content="{{ $description }}">
-  <meta property="og:image" content="{{ "images/profile_picture_high_res.png" | absURL }}">
+  {{ $photo := resources.Get "images/portrait.jpg" }}
+  <meta property="og:image" content="{{ ($photo | fingerprint).Permalink }}">
+  <meta property="og:image:alt" content="{{ site.Title }}">
   {{ $blog := site.GetPage "/posts" }}
   {{ with $blog }}<link rel="alternate" type="application/rss+xml" href="/posts/index.xml" title="Blog">{{ end }}
   {{ $css := resources.FromString "style.css" (readFile "static/style.css") | fingerprint }}
